@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "updatedAt": "2026-11-21T07:51:09.644Z",
+  "updatedAt": "2026-11-25T09:10:42.512Z",
   "collections": {
     "textSnippets": [
       {
@@ -227,6 +227,15 @@
         "createdAt": "2026-11-21T06:52:23.096Z",
         "updatedAt": "2026-11-21T07:51:07.513Z",
         "id": 27
+      },
+      {
+        "title": "AI增加当前的cloudflare的D1存储功能模块",
+        "content": "https://github.com/nyhxiaoning/weapp-vite-tailwindcss-vue-mini.git\n文件位置\nhttps://github.com/nyhxiaoning/weapp-vite-tailwindcss-vue-mini/blob/feature/cook/cloudflare-d1-workers-deployment.md",
+        "category": "Prompt",
+        "description": "部署参考",
+        "createdAt": "2026-11-25T09:10:40.149Z",
+        "updatedAt": "2026-11-25T09:10:40.149Z",
+        "id": 28
       }
     ],
     "prompts": [],
