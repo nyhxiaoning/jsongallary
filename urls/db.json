@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "updatedAt": "2026-11-19T12:19:57.205Z",
+  "updatedAt": "2026-11-27T03:48:40.615Z",
   "collections": {
     "urls": [
       {
@@ -212,6 +212,16 @@
         "createdAt": "2026-11-19T12:19:50.527Z",
         "updatedAt": "2026-11-19T12:19:50.527Z",
         "id": 21
+      },
+      {
+        "name": "我的作品汇总-参考别人的待沉淀建设小镇",
+        "url": "https://littlecity-jianshe.vercel.app/",
+        "snippetContent": "小镇建设有趣有趣",
+        "category": "工具",
+        "description": "",
+        "createdAt": "2026-11-27T03:48:39.243Z",
+        "updatedAt": "2026-11-27T03:48:39.243Z",
+        "id": 22
       }
     ],
     "prompts": [],
