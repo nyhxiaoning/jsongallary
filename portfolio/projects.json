@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T10:23:38.159Z",
+  "updatedAt": "2026-12-09T10:43:52.456Z",
   "projects": [
     {
       "id": "36176e36-6957-4bff-bbb4-152bf61471d7",
@@ -261,7 +261,7 @@
       "id": "8b613e4d-a96c-4805-970e-0213f8d0b035",
       "title": "自习室Agent平台",
       "summary": "自习室 是一个面向个人学习者的全栈学习成长平台，将计划与任务、每日打卡、番茄专注、学习统计、知识库和 AI 助手整合为持续学习闭环。项目重点是让 AI 能结合用户的学习数据、文档和记忆提供可执行的辅助，而不只是进行通用问答。\n参考网上的代码,进行了学习和功能开发",
-      "coverImage": "/start.png",
+      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/todo1.png",
       "projectType": "web",
       "startDate": "2026-07",
       "endDate": "",
@@ -343,9 +343,33 @@
           "images": [
             {
               "id": "9939709a-5a83-4f60-99e4-732e21b655f4",
-              "url": "/start.png",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/todo1.png",
               "alt": "Summer Checkin 产品进入页",
               "caption": "产品进入页与多场景主题展示"
+            },
+            {
+              "id": "65cbbb34-6b13-40de-9466-f7c07a801817",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/todo2.png",
+              "alt": "更强大的专注todo助手",
+              "caption": "更强大的专注todo助手"
+            },
+            {
+              "id": "894f5287-25df-4185-8b8a-ebd6b587b514",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/todo3.png",
+              "alt": "更方便的markdown笔记整理工具",
+              "caption": "更方便的markdown笔记整理工具"
+            },
+            {
+              "id": "98ee9dd4-ad0e-4505-bfd5-cf4e4e4520b5",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/todo4.png",
+              "alt": "完整todo界面使用",
+              "caption": "完整todo界面使用"
+            },
+            {
+              "id": "621dda6b-4c34-4079-b1b5-dddb5375315b",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/todo5.png",
+              "alt": "AI知识库助手",
+              "caption": "AI知识库助手"
             }
           ]
         },
@@ -370,7 +394,7 @@
       ],
       "status": "published",
       "createdAt": "2026-12-09T07:50:40.983Z",
-      "updatedAt": "2026-12-09T07:52:01.715Z"
+      "updatedAt": "2026-12-09T10:43:43.585Z"
     },
     {
       "id": "628e7cd4-97b1-4c20-9194-863dadbbb5a9",
