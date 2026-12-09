@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T07:52:12.564Z",
+  "updatedAt": "2026-12-09T08:00:56.843Z",
   "projects": [
     {
       "id": "c1790605-c558-47bf-81cb-37b4a502d709",
       "title": "Cairn",
-      "summary": "Cairn 是一款本地优先的 AI 阅读桌面应用，帮助读者把自己拥有的电子书转化为按阅读预算组织、带章节来源的学习路径。读者可以逐站阅读幻灯片和旁白，也可以通过伴读 Agent 按需查阅书籍内容，并查看回答所依据的来源。",
-      "coverImage": "https://raw.githubusercontent.com/nyhxiaoning/books-Cairn/main/docs/images/screenshot.jpg",
+      "summary": "Cairn 是一款本地优先的 AI 阅读桌面应用，帮助读者把自己拥有的电子书转化为按阅读预算组织、带章节来源的学习路径。读者可以逐站阅读幻灯片和旁白，也可以通过伴读 Agent 按需查阅书籍内容，并查看回答所依据的来源。\n参考了一些市面上的阅读陪伴工具",
+      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/cairn1.png",
       "projectType": "desktop",
       "startDate": "2026-08",
       "endDate": "2026-11",
@@ -87,9 +87,33 @@
           "images": [
             {
               "id": "0153a49f-da8c-4b18-83dd-f8c9ac2ad86c",
-              "url": "https://raw.githubusercontent.com/nyhxiaoning/books-Cairn/main/docs/images/screenshot.jpg",
-              "alt": "Cairn 桌面阅读器界面",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/cairn1.png",
+              "alt": "Cairn 桌面阅读器界面,支持自动图书导入分类和解析相关图书内容",
               "caption": "书籍阅读与播放界面"
+            },
+            {
+              "id": "4141136c-b27e-42a0-84a0-132ce496e5dd",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/cairn2.png",
+              "alt": "展示当前每本书对应的导出md,相关图书相关元宇宙,分类,导出音频等功能",
+              "caption": "展示当前每本书对应的导出md,相关图书相关元宇宙,分类,导出音频等功能"
+            },
+            {
+              "id": "8574ce4a-9d9d-47ae-92e6-46e9048875aa",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/cairn3.png",
+              "alt": "接入cloudflare的D1管理图书数据,R2来同步当前的图书数据",
+              "caption": "接入cloudflare的D1管理图书数据,R2来同步当前的图书数据"
+            },
+            {
+              "id": "db4cfcc2-0adf-497e-8ca9-31144dff7ef7",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/cairn4.png",
+              "alt": "接入各种常用模型和自定义模型来分析图书",
+              "caption": "接入各种常用模型和自定义模型来分析图书"
+            },
+            {
+              "id": "f42aa2ed-d535-4c28-9f3d-37a6744b94c4",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/cairn5.png",
+              "alt": "图书阅读对话和自动播放AI助手页面",
+              "caption": "图书阅读对话和自动播放AI助手页面"
             }
           ]
         },
@@ -114,7 +138,7 @@
       ],
       "status": "published",
       "createdAt": "2026-12-09T07:51:57.248Z",
-      "updatedAt": "2026-12-09T07:52:00.549Z"
+      "updatedAt": "2026-12-09T08:00:50.420Z"
     },
     {
       "id": "8b613e4d-a96c-4805-970e-0213f8d0b035",
