@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T07:27:55.395Z",
+  "projects": [
+    {
+      "id": "628e7cd4-97b1-4c20-9194-863dadbbb5a9",
+      "title": "小青盒便利店管理后台",
+      "summary": "面向便利店总部与门店运营人员的全栈管理平台，支持组织、门店、权限、库存及小票抽奖等业务管理。通过统一的后台界面和 REST API，帮助运营人员按组织管理日常数据，并支持本地 QA 与生产环境部署。",
+      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe1.png",
+      "projectType": "web",
+      "startDate": "",
+      "endDate": "",
+      "role": "项目开发与维护（具体个人职责范围待确认）",
+      "demoUrl": "https://henryning.top",
+      "sourceUrl": "",
+      "tags": [
+        "便利店运营",
+        "管理后台",
+        "React",
+        "NestJS",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "RBAC",
+        "Docker"
+      ],
+      "highlights": [
+        "实现 React 管理前端与 NestJS REST API 的前后端分离架构。",
+        "建立用户、角色、权限位和菜单授权组成的 RBAC 权限体系，并支持按组织与门店管理数据。",
+        "支持门店小票抽奖业务，包含奖品库存、抽奖记录、核销及库存补偿等流程。",
+        "以 OpenAPI 契约和 Drizzle 数据库迁移作为 API 与数据结构的维护依据。",
+        "提供本地 QA 与生产部署脚本，覆盖数据库迁移、幂等初始化、健康检查及部署回退流程。",
+        "生产环境通过现有 Nginx 提供 HTTPS 入口，API 与 PostgreSQL 不直接开放公网端口。"
+      ],
+      "sections": [
+        {
+          "id": "bbaa4050-ce92-4a85-ba06-8b7422e839ca",
+          "type": "background",
+          "title": "项目背景",
+          "content": "项目用于支持便利店总部及多个门店的日常运营管理。总部需要维护组织和门店关系、账号权限及运营数据；门店侧需要使用小票抽奖等业务能力。项目将运营管理界面、业务 API 和数据库初始化流程统一维护，减少多门店数据管理与部署操作中的重复工作。"
+        },
+        {
+          "id": "392894f5-26eb-4314-bcf2-f1c11d123406",
+          "type": "features",
+          "title": "项目功能",
+          "content": "围绕管理后台、组织权限和门店运营业务提供功能模块；具体页面以当前仓库实现和 API 契约为准。",
+          "items": [
+            "用户、角色与菜单授权管理",
+            "基于组织及门店关系的数据管理",
+            "门店与总部组织初始化及关联",
+            "小票抽奖、奖品库存与抽奖记录管理",
+            "抽奖核销及相关库存状态处理",
+            "管理后台通用表格、表单与数据视图",
+            "Swagger API 文档与健康检查接口",
+            "数据库迁移、初始化种子数据与演示数据维护"
+          ]
+        },
+        {
+          "id": "5a36a4eb-a647-44fc-887c-1cd129e699a0",
+          "type": "tech-stack",
+          "title": "技术栈",
+          "content": "采用 React SPA、NestJS API 和 PostgreSQL 数据库的前后端分离方案，通过 Docker Compose 编排本地及生产服务。",
+          "items": [
+            "React 19",
+            "TypeScript",
+            "Vite",
+            "HeroUI",
+            "TanStack Router",
+            "TanStack Query",
+            "NestJS 11",
+            "PostgreSQL",
+            "Drizzle ORM",
+            "JWT",
+            "OpenAPI / Swagger",
+            "Docker Compose",
+            "Nginx"
+          ]
+        },
+        {
+          "id": "68296625-2c24-4015-8186-a05fa8dd28cd",
+          "type": "core-tech",
+          "title": "核心技术",
+          "content": "前端以 React SPA 提供管理界面，通过同源 /api 路径访问 NestJS REST API。后端通过 OpenAPI 契约描述接口，并使用 Drizzle ORM 和版本化迁移管理 PostgreSQL 结构。身份认证使用 JWT 双令牌；授权结合用户、角色、权限位及菜单授权。门店业务数据与组织关系关联，用于支撑多组织运营。部署脚本按环境执行构建、迁移、初始化和健康检查；生产 API 与数据库仅在 Docker 内部网络访问，由现有 Nginx 代理前端 HTTPS 流量。"
+        },
+        {
+          "id": "5ad627ad-d9fa-45dd-a64e-18b311bd5357",
+          "type": "results",
+          "title": "项目成果",
+          "content": "形成一套可在本地 QA 和生产环境运行的全栈管理系统，并提供可重复执行的初始化及部署流程。项目种子数据支持创建总部和 5 个商场组织、绑定门店，并为每个商场初始化 4 种奖品库存。部署方案支持健康检查、数据库备份及应用镜像回退；仓库资料未提供用户规模、性能提升或业务营收等量化指标。"
+        },
+        {
+          "id": "c381395e-b062-47ea-9658-0de43daef0dc",
+          "type": "responsibilities",
+          "title": "个人职责",
+          "content": "仓库包含前端、后端、数据库迁移、初始化脚本及部署配置。仅凭仓库内容无法准确区分个人与团队的具体贡献；可确认的项目工作范围包括管理后台与 API 开发维护、业务数据建模、权限和抽奖流程实现，以及容器化部署支持。"
+        },
+        {
+          "id": "b3ed5f1a-9e19-41ad-b980-8d51b24c7870",
+          "type": "retrospective",
+          "title": "项目复盘",
+          "content": "将 API 契约、数据库迁移和种子数据作为明确的维护边界，有助于不同前端消费同一套后端能力，也让新环境初始化更可重复。权限和门店组织关系是多门店场景的基础，应持续确保接口层对数据范围进行校验。后续可补充真实业务使用数据、接口性能指标和自动化端到端验证结果，并在功能迭代中持续审查迁移兼容性、备份恢复流程及门店数据隔离。"
+        },
+        {
+          "id": "478ec393-f41e-4f84-80a7-bae962fe364b",
+          "type": "gallery",
+          "title": "项目图例",
+          "content": "",
+          "items": [],
+          "images": [
+            {
+              "id": "db83f04f-401d-4305-b481-5ad8adfe5ccb",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe1.png",
+              "alt": "整体系统功能图",
+              "caption": "登录RBAC管理"
+            },
+            {
+              "id": "6bbb5193-d737-4737-badb-0e2ed9c1d100",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe2.png",
+              "alt": "组织架构权限",
+              "caption": "权限管理图"
+            },
+            {
+              "id": "b907c38f-c0b4-462d-b15d-607f7cabf9da",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe3.png",
+              "alt": "库存管理模块图",
+              "caption": "库存管理模块和自动调整库存记录运维展示,导出运维每日数据"
+            },
+            {
+              "id": "e1c95e06-0c41-486b-9a25-d4b1f152d182",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe4.png",
+              "alt": "小票核心模块设计,小票核心模块的中奖设计,小票核销,小票管理",
+              "caption": "小票核心模块设计,小票核心模块的中奖设计,小票核销,小票管理"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "createdAt": "2026-12-09T06:36:23.852Z",
+      "updatedAt": "2026-12-09T07:02:09.457Z"
+    }
+  ]
+}
