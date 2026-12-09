@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T10:43:52.456Z",
+  "updatedAt": "2026-12-09T11:10:05.450Z",
   "projects": [
     {
       "id": "36176e36-6957-4bff-bbb4-152bf61471d7",
@@ -530,6 +530,112 @@
       "status": "published",
       "createdAt": "2026-12-09T06:36:23.852Z",
       "updatedAt": "2026-12-09T07:02:09.457Z"
+    },
+    {
+      "id": "39c7f666-b73d-4508-8994-1ba01d7c5c10",
+      "title": "MicPyIDEPc｜浏览器 MicroPython 与 ESP32 教学 IDE",
+      "summary": "面向编程学习者和电子教学场景，提供在浏览器中编辑并运行真实 MicroPython 的实验环境。通过 Web Worker、MicroPython WASM、虚拟设备和 ESP32 电路画布，把代码执行、运行输出与外设反馈连成一条可交互的学习链路。",
+      "coverImage": "",
+      "projectType": "web",
+      "startDate": "2026-09",
+      "endDate": "",
+      "role": "前端架构师",
+      "demoUrl": "",
+      "sourceUrl": "https://github.com/nyhxiaoning/react-wasm-pc",
+      "tags": [
+        "React",
+        "TypeScript",
+        "MicroPython",
+        "WebAssembly",
+        "Web Worker",
+        "ESP32",
+        "在线 IDE",
+        "虚拟硬件"
+      ],
+      "highlights": [
+        "在浏览器 Web Worker 中运行真实 MicroPython WASM，为用户代码提供独立执行环境。",
+        "实现带 session、sequence 和版本信息的执行消息协议，处理执行状态、超时、停止、Worker 重建和过期消息过滤。",
+        "通过结构化硬件桥接，将 MicroPython 调用转换为虚拟 LED、GPIO、Servo、PWM、ADC、Motor 等设备状态。",
+        "实现 ESP32 电路画布、器件连接约束和教学型电路求值，并将代码执行结果映射到电路预览。",
+        "对 PWM、ADC、Motor 等高频更新采用按设备合并和批量刷新，降低跨 Worker 消息量。",
+        "以设备模型、适配器和渲染组件分层组织状态，支持演示案例、运行前输入快照和设备重置。"
+      ],
+      "sections": [
+        {
+          "id": "f8160de3-7d12-47b3-921b-2a44208f5b13",
+          "type": "background",
+          "title": "项目背景",
+          "content": "MicroPython 与 ESP32 的学习通常需要本地安装工具链、配置运行环境或连接实体硬件，初学者容易在环境准备和设备调试上遇到门槛。项目希望提供一个浏览器内的教学实验环境，让用户可以编写并执行真实 MicroPython 代码，观察控制台输出和虚拟硬件反馈。当前成果主要覆盖虚拟实验闭环；真实设备连接、线上发布和真实浏览器端到端验收仍未形成完整证据。"
+        },
+        {
+          "id": "82fe7cf3-e6c5-4148-8b7b-c19792986e78",
+          "type": "features",
+          "title": "项目功能",
+          "content": "围绕“编写代码—执行程序—观察反馈—搭建实验”组织功能，支持 MicroPython 运行、虚拟设备预览和 ESP32 教学电路。",
+          "items": [
+            "基于 Monaco 的代码编辑与运行控制",
+            "MicroPython 程序执行状态、Console 输出与错误展示",
+            "停止、超时处理、重置及 Worker 重建",
+            "虚拟 LED、Display、GPIO、Button、Servo、PWM、ADC 和 Motor",
+            "ESP32 DevKitC V4 器件画布、端口连接和受限电路求值",
+            "PIR、DHT11 等输入设备及运行前输入快照",
+            "演示案例目录：加载案例时同步代码、电路和输入初值",
+            "虚拟设备状态预览与显式重置"
+          ]
+        },
+        {
+          "id": "a6ed51fa-9104-4e0e-a474-cf2a4348da14",
+          "type": "tech-stack",
+          "title": "技术栈",
+          "content": "项目采用 React 前端承载 IDE 和交互界面，通过 Worker 与 WASM 执行运行时，并用类型化协议隔离执行层和设备层。",
+          "items": [
+            "React 18",
+            "TypeScript",
+            "Vite 5",
+            "Monaco Editor",
+            "MicroPython WebAssembly",
+            "Web Worker",
+            "Ant Design",
+            "TailwindCSS",
+            "Vitest",
+            "SVG 电路画布"
+          ]
+        },
+        {
+          "id": "7a674c9d-3d77-4f07-a429-67628db88ce8",
+          "type": "core-tech",
+          "title": "核心技术",
+          "content": "代码执行采用分层架构：React IDE 页面负责交互和展示，Execution Controller 管理执行会话与 Worker 生命周期，类型化协议负责主线程和 Worker 间通信，Runtime Adapter 封装 MicroPython WASM 的加载和调用。Worker 运行用户 Python 代码，并将标准输出、异常和硬件事件分别发送回主线程。每次执行使用 sessionId 和递增序号识别消息，避免旧 Worker 或旧会话的事件污染当前界面；停止和超时通过终止并重建 Worker 恢复可控状态。硬件能力通过结构化 JS FFI 暴露给 MicroPython，经过 schema 校验后转换为领域设备事件。VirtualDeviceAdapter 将事件映射到不可变 DeviceState 和纯 reducer，视图只负责呈现状态。ESP32 电路使用 CircuitGraph 表达器件与连线，由独立的受限求值器计算导通、开路、冲突和外设结果。PWM、ADC、Motor 对高频操作合并每个设备的最终状态或采样摘要，再批量发送，控制跨线程通信压力。"
+        },
+        {
+          "id": "a2c1f1a8-f84d-4044-ae32-dda1e72aec2d",
+          "type": "gallery",
+          "title": "项目图示",
+          "content": "仓库信息未提供可确认的线上截图或封面图片，暂不填入示例图片地址。可在面试材料中补充 IDE 主界面、ESP32 电路画布和运行结果截图。",
+          "images": []
+        },
+        {
+          "id": "a303720a-1e25-4ad0-b7fe-6629461db82b",
+          "type": "results",
+          "title": "项目成果",
+          "content": "当前分支已形成从编辑器到真实 MicroPython WASM 执行，再到 Console 和虚拟外设预览的主要功能闭环，并实现 ESP32 电路建模、案例目录和多类设备输入输出。项目复盘记录的 2026-11-25 基线为 37 个测试文件、284 项自动化测试通过，Lint 和生产构建通过；其中包含真实 WASM 合同测试。该记录没有证明真实浏览器端到端验收、正式发布或线上用户指标，因此这些成果不作为已完成项目指标陈述。"
+        },
+        {
+          "id": "92daf346-4ae9-47b9-86f8-dc158c624419",
+          "type": "responsibilities",
+          "title": "个人职责",
+          "content": "建议根据实际分工确认表述：负责 IDE 页面和设备交互实现；参与执行控制器、Worker 通信协议及 MicroPython WASM 运行时接入；实现虚拟硬件桥接、设备状态管理和高频事件合并；参与 ESP32 电路图模型、连接约束、求值器及演示案例；通过自动化测试验证核心执行链路和设备行为。"
+        },
+        {
+          "id": "df529509-21f5-4b3f-9d08-ed49287497d3",
+          "type": "retrospective",
+          "title": "项目复盘",
+          "content": "项目中最有价值的工程实践，是把 UI、代码执行、跨线程协议、硬件设备模型和电路渲染分开，使新增设备可以沿着明确边界扩展；固定并自托管 MicroPython WASM 运行时，也让依赖来源和升级过程更可追踪。高频设备事件通过最终状态合并减少了通信压力，但当前展示的是状态和采样摘要，不提供完整的波形或实时采样时序。现阶段电路模拟面向教学场景，不等同于完整电气仿真；运行期间修改的按钮和传感器输入主要在下一次 Run 生效。后续重点是补充真实浏览器 E2E、完善项目入口文档、明确 MicroPython 与 Manim 等并行方向的产品边界，并按产品目标决定是否推进 Web Serial 真机连接和发布流程。"
+        }
+      ],
+      "status": "draft",
+      "createdAt": "2026-12-09T11:03:50.968Z",
+      "updatedAt": "2026-12-09T11:08:58.891Z"
     }
   ]
 }
