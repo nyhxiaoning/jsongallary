@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T01:18:47.028Z",
+  "updatedAt": "2026-12-10T03:10:15.151Z",
   "projects": [
     {
       "id": "cee17129-8673-432a-8964-106775807020",
       "title": "家庭厨房与菜谱管理小程序",
       "summary": "面向家庭烹饪场景，帮助用户整理个人菜谱与菜品、记录餐厅探店体验，并通过待做清单生成今日菜单。项目支持微信小程序和 Web 双端使用，提供本地数据持久化及 Web 端云端同步能力。",
-      "coverImage": "",
+      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan1.png",
       "projectType": "mini-program",
       "startDate": "",
       "endDate": "",
@@ -80,7 +80,38 @@
           "type": "gallery",
           "title": "项目图示",
           "content": "可补充微信小程序和 Web 端的厨房首页、菜品市场、餐厅探店及菜单记录页面截图。",
-          "images": []
+          "images": [
+            {
+              "id": "705b1295-6b21-4c62-b6d0-e22923ed7830",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan1.png",
+              "alt": "我的厨房",
+              "caption": "我的厨房"
+            },
+            {
+              "id": "531e8611-e33b-4517-9ae5-86a2b201c751",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan2.png",
+              "alt": "菜品市场",
+              "caption": "菜品市场"
+            },
+            {
+              "id": "c2907a70-8568-461a-a800-aca8b52c1930",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan3.png",
+              "alt": "饮食记录",
+              "caption": "饮食记录"
+            },
+            {
+              "id": "aad51ec6-372c-413e-8825-a7ab55b5445c",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan4.png",
+              "alt": "发现餐厅",
+              "caption": "发现餐厅"
+            },
+            {
+              "id": "9410907b-fd49-4bae-9ee5-88e5082c7937",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan5.png",
+              "alt": "个人数据中心",
+              "caption": "个人数据中心"
+            }
+          ]
         },
         {
           "id": "d01f1833-87a1-443f-abcf-e0d2666ba34c",
@@ -103,13 +134,13 @@
       ],
       "status": "published",
       "createdAt": "2026-12-10T01:17:05.666Z",
-      "updatedAt": "2026-12-10T01:17:08.450Z"
+      "updatedAt": "2026-12-10T03:10:05.590Z"
     },
     {
       "id": "4eb186f5-86b8-4065-87f3-dbceaaa272a6",
       "title": "Nest-Admin-Soybean PixelArt 创作者平台",
       "summary": "这是一个面向企业后台、像素艺术创作者和作品社区用户的全栈创作平台。项目整合了多租户后台、RBAC 权限、作品管理、像素画编辑、GIF 导出、作品审核、移动端社区和 PixelMug 设备分发能力。",
-      "coverImage": "",
+      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/pixel2.png",
       "projectType": "web",
       "startDate": "2025-11",
       "endDate": "",
@@ -145,7 +176,7 @@
           "id": "21354f22-5ef4-46ea-964c-6185c178c4c7",
           "type": "background",
           "title": "项目背景",
-          "content": "项目面向像素艺术创作者、作品审核人员、社区用户和设备使用者，解决像素作品从创作、保存、发布、审核、展示到设备分发之间链路分散的问题。传统图片上传只能保存最终结果，无法继续编辑图层和动画，因此项目重点建设了可编辑的多帧、多图层像素项目模型，并通过 PC 创作者中心和移动端 WebApp 支撑不同角色的使用场景。"
+          "content": "项目面向像素艺术创作者、作品审核人员、社区用户和设备使用者，同时通过引入AI生图和辅助动效加入功能, 协助创作者创作, 解决像素作品从创作、保存、发布、审核、展示到设备分发之间链路分散的问题。传统图片上传只能保存最终结果，无法继续编辑图层和动画，因此项目重点建设了可编辑的多帧、多图层像素项目模型，并通过 PC 创作者中心和移动端 WebApp 支撑不同角色的使用场景。"
         },
         {
           "id": "a3029bf7-bca4-4842-84a6-3800011ce47c",
@@ -219,7 +250,26 @@
           "type": "gallery",
           "title": "项目图示",
           "content": "建议补充 PC 创作者中心、像素编辑器、多帧时间轴、作品审核页面、移动端作品社区、作品详情页和 PixelMug 设备预览等截图，形成从创作到发布的完整展示链路。",
-          "images": []
+          "images": [
+            {
+              "id": "a6efcc9c-d794-46e8-9ce9-b19e70d092d3",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/pixel3.png",
+              "alt": "AI协助生图实现",
+              "caption": "AI协助生图实现"
+            },
+            {
+              "id": "3f16050d-8b9c-4cee-b2cc-8db406e9bca4",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/pixel2.png",
+              "alt": "核心像素创作器,支持创作png和gif图",
+              "caption": "核心像素创作器,支持创作png和gif图"
+            },
+            {
+              "id": "e436f408-140e-46d5-8932-64fe5ea706e2",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/pixel1.png",
+              "alt": "所有的图片创作功能",
+              "caption": "所有的图片创作功能"
+            }
+          ]
         },
         {
           "id": "003b4f4b-10c4-4675-aaa9-1e68acbfaa39",
@@ -231,7 +281,7 @@
           "id": "462815c0-63c1-49c8-bd89-b59aa6ad5156",
           "type": "responsibilities",
           "title": "个人职责",
-          "content": "负责前端业务架构和核心页面开发，参与 Vue 管理端、PC 创作者中心和 React 移动端的功能建设；负责像素编辑器的数据模型、画布交互、图层合成、帧管理、GIF 导入导出和本地持久化；负责作品列表、作品详情、发布审核、收藏点赞、分享二维码和浏览量统计等业务；参与 API 数据结构设计、前后端接口联调、对象存储上传、宿主 App Bridge 和 PixelMug 设备能力接入；同时参与项目复盘、问题定位、构建流程和工程质量治理。"
+          "content": "负责前端业务架构和核心页面开发，参与 Vue 管理端、PC 创作者中心和 React 移动端的功能建设；负责像素编辑器的数据模型、画布交互、图层合成、帧管理、GIF 导入导出和本地持久化；负责作品列表、作品详情、发布审核、收藏点赞、分享二维码和浏览量统计等业务；AI生图功能; 参与 API 数据结构设计、前后端接口联调、对象存储上传、宿主 App Bridge 和 PixelMug 设备能力接入；同时参与项目复盘、问题定位、构建流程和工程质量治理。"
         },
         {
           "id": "e389bf16-421a-4304-b647-7d7f1d3fde75",
@@ -242,7 +292,7 @@
       ],
       "status": "published",
       "createdAt": "2026-12-10T01:11:54.114Z",
-      "updatedAt": "2026-12-10T01:12:03.581Z"
+      "updatedAt": "2026-12-10T03:07:37.533Z"
     },
     {
       "id": "39c7f666-b73d-4508-8994-1ba01d7c5c10",
