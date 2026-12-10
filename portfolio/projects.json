@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T03:21:31.513Z",
+  "updatedAt": "2026-12-10T03:37:34.624Z",
   "projects": [
     {
       "id": "cee17129-8673-432a-8964-106775807020",
@@ -292,7 +292,7 @@
       ],
       "status": "published",
       "createdAt": "2026-12-10T01:11:54.114Z",
-      "updatedAt": "2026-12-10T03:07:37.533Z"
+      "updatedAt": "2026-12-10T03:37:26.338Z"
     },
     {
       "id": "39c7f666-b73d-4508-8994-1ba01d7c5c10",
@@ -600,7 +600,7 @@
           "id": "201fc207-44b5-4b4f-b0b7-0f5359ea1d08",
           "type": "tech-stack",
           "title": "技术栈",
-          "content": "前端使用 Vue 3 构建单页管理应用，采用 Vite 开发与构建，通过 Vue Router 管理页面路由，并使用 Axios 对接管理端 API。",
+          "content": "前端使用 Vue 3 构建单页管理应用，采用 Vite 开发与构建，通过 Vue Router 管理页面路由，并使用 Axios 对接管理端 API。\n后端使用 Java 8 + Spring Boot 2.7 + Spring MVC + MyBatis + MySQL + Redis，配套 Maven、HikariCP、Swagger、Lombok 和 Docker Compose。",
           "items": [
             "Vue 3",
             "JavaScript",
@@ -623,7 +623,7 @@
           "id": "4a8dc35f-f3d0-4b7e-b83d-1154f8403c00",
           "type": "gallery",
           "title": "项目图示",
-          "content": "以下为项目 README 中展示的后台系统页面预览。面试展示时建议替换为当前版本的登录页、商品管理页、订单处理页和文档编辑页截图。",
+          "content": "以下为项目 README 中展示的后台系统页面预览。面试展示时建议替换为当前版本的登录页、商品管理页、订单处理页和文档编辑页截图。\n",
           "images": [
             {
               "id": "da4be5fd-3b9e-4f3f-bf05-eb1e0b10e236",
@@ -649,12 +649,12 @@
           "id": "455991ed-8391-4e6e-93f3-04aa1715814c",
           "type": "retrospective",
           "title": "项目复盘",
-          "content": "项目覆盖了典型电商后台的多类业务流程，也展示了在既有管理系统中扩展内容工具的实践。后续可补充统一的表单校验与错误提示规范、关键流程自动化验证、权限与路由守卫说明，以及可复现的部署和演示环境。面试讲解时可以重点说明一次完整业务流程、模块间的数据交互方式，以及新增文档工作台时遇到的问题与解决过程。"
+          "content": "项目覆盖了典型电商后台的多类业务流程，也展示了在既有管理系统中扩展内容工具的实践。后续可补充统一的表单校验与错误提示规范、关键流程自动化验证、权限与路由守卫说明，以及可复现的部署和演示环境。后端相关链路: HTTP 请求进入 Spring MVC Controller，参数绑定和校验后交给 Service 处理业务逻辑，再通过 MyBatis Mapper/XML 操作 MySQL，最后返回统一的 Result 响应。管理员和商城用户的 Token 通过自定义注解及 MVC 参数解析器处理。"
         }
       ],
       "status": "published",
       "createdAt": "2026-12-09T10:06:18.577Z",
-      "updatedAt": "2026-12-09T10:23:28.775Z"
+      "updatedAt": "2026-12-10T03:36:49.777Z"
     },
     {
       "id": "c1790605-c558-47bf-81cb-37b4a502d709",
@@ -927,7 +927,7 @@
       ],
       "status": "published",
       "createdAt": "2026-12-09T06:36:23.852Z",
-      "updatedAt": "2026-12-10T03:18:41.249Z"
+      "updatedAt": "2026-12-10T03:37:03.736Z"
     }
   ]
 }
