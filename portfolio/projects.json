@@ -1,12 +1,151 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T23:50:47.756Z",
+  "updatedAt": "2026-12-10T01:13:24.228Z",
   "projects": [
+    {
+      "id": "4eb186f5-86b8-4065-87f3-dbceaaa272a6",
+      "title": "Nest-Admin-Soybean PixelArt 创作者平台",
+      "summary": "这是一个面向企业后台、像素艺术创作者和作品社区用户的全栈创作平台。项目整合了多租户后台、RBAC 权限、作品管理、像素画编辑、GIF 导出、作品审核、移动端社区和 PixelMug 设备分发能力。",
+      "coverImage": "",
+      "projectType": "web",
+      "startDate": "2025-11",
+      "endDate": "",
+      "role": "前端开发 / 全栈协作",
+      "demoUrl": "https://www.linlingqin.top/",
+      "sourceUrl": "",
+      "tags": [
+        "Vue 3",
+        "React 18",
+        "TypeScript",
+        "NestJS",
+        "Prisma",
+        "PostgreSQL",
+        "Redis",
+        "PixelArt",
+        "RBAC",
+        "多租户",
+        "作品管理",
+        "GIF 导出"
+      ],
+      "highlights": [
+        "搭建 pnpm workspace + Turbo 的前后端 Monorepo，统一管理服务端、管理端、PC 创作者中心、移动端像素应用和共享类型。",
+        "实现 Project → Frame → Layer → Pixel 的可编辑像素项目数据模型，支持多帧、多图层、图层透明度和动画帧时长。",
+        "实现像素画图层合成、GIF 调色板生成、最近邻放大、LZW 压缩和浏览器 Blob 文件导出。",
+        "设计并实现图片加载完成、可见面积达到 50%、连续停留 1 秒后才计入浏览量的有效浏览机制。",
+        "通过 sessionStorage 按作品和来源进行前端去重，并使用后端返回的最终浏览量更新页面，避免前端乐观计数不一致。",
+        "建设 PC 端创作者中心，覆盖作品编辑、作品管理、发布、审核、产品和系统设置等工作流。",
+        "接入移动端宿主 App Bridge，实现用户信息、分享二维码、PixelMug 设备预览和像素作品发送能力。",
+        "后端引入认证、RBAC、多租户隔离、Redis、Bull 队列、对象存储、日志、监控和 OpenAPI 能力。"
+      ],
+      "sections": [
+        {
+          "id": "21354f22-5ef4-46ea-964c-6185c178c4c7",
+          "type": "background",
+          "title": "项目背景",
+          "content": "项目面向像素艺术创作者、作品审核人员、社区用户和设备使用者，解决像素作品从创作、保存、发布、审核、展示到设备分发之间链路分散的问题。传统图片上传只能保存最终结果，无法继续编辑图层和动画，因此项目重点建设了可编辑的多帧、多图层像素项目模型，并通过 PC 创作者中心和移动端 WebApp 支撑不同角色的使用场景。"
+        },
+        {
+          "id": "a3029bf7-bca4-4842-84a6-3800011ce47c",
+          "type": "features",
+          "title": "项目功能",
+          "content": "项目由后台管理、PC 创作者中心、移动端像素社区和服务端业务系统组成，覆盖从内容创建到发布运营的完整流程。",
+          "items": [
+            "用户登录、身份认证和角色权限控制",
+            "多租户管理、租户套餐、功能开关和配额管理",
+            "用户、角色、菜单、部门、岗位和系统配置管理",
+            "像素作品创建、编辑、保存、复制和删除",
+            "32×16 像素编辑区域与 256×256 世界画布",
+            "多帧动画、多图层、图层可见性和透明度控制",
+            "画笔、橡皮、填充、形状、选区、移动和取色工具",
+            "撤销、重做、帧复制、帧排序和帧删除",
+            "GIF 导入、GIF 预览和 GIF 导出",
+            "PNG、JPEG、GIF 图片导入与像素化处理",
+            "RGB565/BIN 设备文件生成",
+            "作品发布、下架、审核和审核历史",
+            "作品分类、搜索、分页、收藏、点赞和分享",
+            "作品详情、分享详情和二维码生成",
+            "有效浏览量统计和来源分类统计",
+            "PixelMug 设备预览以及像素作品发送",
+            "中英文国际化和多环境构建"
+          ]
+        },
+        {
+          "id": "3bb29612-0df6-4fe6-b3da-15028ab4f4ef",
+          "type": "tech-stack",
+          "title": "技术栈",
+          "content": "项目采用前后端分离和 Monorepo 组织方式，不同端根据使用场景选择对应技术栈。",
+          "items": [
+            "Vue 3、Vite、TypeScript",
+            "React 18、Vite、React Router",
+            "Element Plus、Ant Design Mobile",
+            "Pinia、React Context、sessionStorage",
+            "NestJS、Prisma、PostgreSQL",
+            "Redis、Bull、定时任务",
+            "Axios、Swagger/OpenAPI",
+            "阿里云 OSS 和对象存储",
+            "Canvas API、GIF 编解码、RGB565/BIN 转换",
+            "JeeWeb、DeviceManager、PixelMug Bridge",
+            "Pino 日志、Prometheus、OpenTelemetry",
+            "pnpm workspace、Turbo、Docker、GitHub Actions"
+          ]
+        },
+        {
+          "id": "6d0b843b-34a2-4b27-881f-d0fa60727d55",
+          "type": "core-tech",
+          "title": "核心技术",
+          "content": "第一，像素编辑器采用 Project → Frame → Layer → Pixel 的分层数据模型。Project 保存项目元数据，Frame 保存动画帧和 delay，Layer 保存可见性、不透明度以及像素数据。编辑器同时维护 32×16 局部像素和 256×256 画布坐标，通过 viewportX/viewportY 完成坐标映射，既支持设备尺寸编辑，也支持大画布定位。第二，GIF 导出时先按图层顺序合成每一帧，再进行最近邻放大、全局调色板生成、颜色索引映射和 LZW 压缩，最后组装 GIF89a 二进制并通过 Blob 下载或上传。第三，撤销重做采用双栈加完整状态快照设计：编辑前将整个项目序列化进入 history，撤销时把当前状态放入 future 并恢复上一份快照，重做时反向操作。第四，浏览量统计使用 IntersectionObserver、图片 decode 和 1000ms 定时器，只有图片完成渲染、可见面积达到 50% 且连续停留 1 秒才上报；前端按 source + artworkId 使用 sessionStorage 去重，后端负责最终幂等和计数。第五，服务端通过 JWT、RBAC、租户上下文和 Prisma 数据访问层实现认证、授权和数据隔离，并结合 Redis、队列、对象存储和监控能力支撑业务运行。"
+        },
+        {
+          "id": "861ce5ed-2178-4c18-b0ba-0189ce093407",
+          "type": "core-tech",
+          "title": "系统架构",
+          "content": "整体采用分层架构：前端应用层负责交互和页面状态，API 层负责接口封装，NestJS 服务端负责认证、权限、租户和业务逻辑，Prisma 负责数据库访问，PostgreSQL 保存核心业务数据，Redis 负责缓存和会话相关能力，Bull 负责异步任务，对象存储负责图片、GIF、BIN 和可编辑 JSON 文件。项目通过 pnpm workspace 和 Turbo 统一管理多个应用与共享类型，减少前后端数据模型重复定义。",
+          "items": [
+            "apps/server：NestJS 后端和业务 API",
+            "apps/web：Vue 企业后台管理端",
+            "apps/pc-creator-center：PC 像素创作者中心",
+            "apps/miniapp-pixelart-ai：React 移动端像素创作与社区应用",
+            "packages/types：前后端共享类型",
+            "PostgreSQL：用户、租户、作品、审核和系统数据",
+            "Redis/Bull：缓存、队列和异步任务",
+            "OSS：图片、GIF、BIN 和可编辑文件存储"
+          ]
+        },
+        {
+          "id": "092370e4-e1d4-41a6-a28f-2a7c84a30292",
+          "type": "gallery",
+          "title": "项目图示",
+          "content": "建议补充 PC 创作者中心、像素编辑器、多帧时间轴、作品审核页面、移动端作品社区、作品详情页和 PixelMug 设备预览等截图，形成从创作到发布的完整展示链路。",
+          "images": []
+        },
+        {
+          "id": "003b4f4b-10c4-4675-aaa9-1e68acbfaa39",
+          "type": "results",
+          "title": "项目成果",
+          "content": "项目已经形成一套覆盖创作、管理、发布、审核、展示和设备分发的像素艺术业务基础设施。工程上完成了多应用 Monorepo、共享类型、全栈 API、权限和租户能力、像素编辑器、GIF 处理、作品文件上传以及移动端宿主 Bridge 接入。当前复盘结论是：功能骨架和核心链路已经形成，但生产交付质量仍需要通过自动化测试、权限验收、跨端数据往返测试、真实宿主 WebView 验证和发布回滚演练进一步证明。"
+        },
+        {
+          "id": "462815c0-63c1-49c8-bd89-b59aa6ad5156",
+          "type": "responsibilities",
+          "title": "个人职责",
+          "content": "负责前端业务架构和核心页面开发，参与 Vue 管理端、PC 创作者中心和 React 移动端的功能建设；负责像素编辑器的数据模型、画布交互、图层合成、帧管理、GIF 导入导出和本地持久化；负责作品列表、作品详情、发布审核、收藏点赞、分享二维码和浏览量统计等业务；参与 API 数据结构设计、前后端接口联调、对象存储上传、宿主 App Bridge 和 PixelMug 设备能力接入；同时参与项目复盘、问题定位、构建流程和工程质量治理。"
+        },
+        {
+          "id": "e389bf16-421a-4304-b647-7d7f1d3fde75",
+          "type": "retrospective",
+          "title": "项目复盘",
+          "content": "项目最大的经验是：像素编辑器不能只保存最终图片，而应保存可重建、可编辑的项目文档；数据模型一旦设计不清楚，撤销重做、动画预览、GIF 导出和跨端保存都会受到影响。当前实现适合 32×16 小画布，完整快照撤销简单可靠，但如果未来扩大画布或增加大量帧，需要升级为操作命令、局部像素补丁和检查点快照。项目当前仍需补齐测试和交付证据，包括 Project 数据迁移测试、保存加载往返测试、GIF 导出测试、权限角色矩阵、浏览量接口幂等测试、宿主 WebView 和 PixelMug 真实设备回归，以及 CI 中的 lint、typecheck、unit、E2E 和安全扫描门禁。后续可继续建设协作编辑、增量保存、操作回放、统一 OpenAPI 契约和更完整的可观测性体系。"
+        }
+      ],
+      "status": "published",
+      "createdAt": "2026-12-10T01:11:54.114Z",
+      "updatedAt": "2026-12-10T01:12:03.581Z"
+    },
     {
       "id": "39c7f666-b73d-4508-8994-1ba01d7c5c10",
       "title": "MicPyIDEPc｜浏览器 MicroPython 与 ESP32 教学 IDE",
       "summary": "面向编程学习者和电子教学场景，提供在浏览器中编辑并运行真实 MicroPython 的实验环境。通过 Web Worker、MicroPython WASM、虚拟设备和 ESP32 电路画布，把代码执行、运行输出与外设反馈连成一条可交互的学习链路。",
-      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/ide1.png",
+      "coverImage": "",
       "projectType": "web",
       "startDate": "2026-09",
       "endDate": "",
@@ -83,32 +222,7 @@
           "type": "gallery",
           "title": "项目图示",
           "content": "仓库信息未提供可确认的线上截图或封面图片，暂不填入示例图片地址。可在面试材料中补充 IDE 主界面、ESP32 电路画布和运行结果截图。",
-          "images": [
-            {
-              "id": "792ff4ea-c97a-4b2e-917b-b13405a08a8b",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/ide1.png",
-              "alt": "micpython实时代码加载和执行",
-              "caption": "micpython实时代码加载和执行"
-            },
-            {
-              "id": "a7478f5c-6fe7-4600-86b5-eeb8439aa73f",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/ide2.png",
-              "alt": "模拟esp32设备引脚",
-              "caption": "模拟esp32设备引脚"
-            },
-            {
-              "id": "c14b0799-10b6-4b48-8b6d-8a570b40bad7",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/ide3.png",
-              "alt": "众多物联网设备联动案例和接线图",
-              "caption": "众多物联网设备联动案例和接线图"
-            },
-            {
-              "id": "134d7e31-05c4-4241-9926-f669e8a99d9f",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/ide4.png",
-              "alt": "实时代码执行电路检查和实时执行结果展示",
-              "caption": "实时代码执行电路检查和实时执行结果展示"
-            }
-          ]
+          "images": []
         },
         {
           "id": "a303720a-1e25-4ad0-b7fe-6629461db82b",
@@ -129,9 +243,9 @@
           "content": "项目中最有价值的工程实践，是把 UI、代码执行、跨线程协议、硬件设备模型和电路渲染分开，使新增设备可以沿着明确边界扩展；固定并自托管 MicroPython WASM 运行时，也让依赖来源和升级过程更可追踪。高频设备事件通过最终状态合并减少了通信压力，但当前展示的是状态和采样摘要，不提供完整的波形或实时采样时序。现阶段电路模拟面向教学场景，不等同于完整电气仿真；运行期间修改的按钮和传感器输入主要在下一次 Run 生效。后续重点是补充真实浏览器 E2E、完善项目入口文档、明确 MicroPython 与 Manim 等并行方向的产品边界，并按产品目标决定是否推进 Web Serial 真机连接和发布流程。"
         }
       ],
-      "status": "published",
+      "status": "draft",
       "createdAt": "2026-12-09T11:03:50.968Z",
-      "updatedAt": "2026-12-09T23:49:54.736Z"
+      "updatedAt": "2026-12-09T12:25:27.150Z"
     },
     {
       "id": "8b613e4d-a96c-4805-970e-0213f8d0b035",
@@ -268,9 +382,9 @@
           "content": "项目实践让我认识到，AI 功能的工程难点不仅在模型调用，还包括上下文边界、工具权限、失败降级、数据隔离、持久化和成本追踪。将模型池、工具路由、记忆和检索拆为独立模块，有助于复用和排查问题。后续可以优先完善版本化数据库迁移与执行台账、生产环境监控和备份、自动化构建验收，并建立真实用户反馈、RAG 检索质量和 AI 响应延迟等指标。"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "createdAt": "2026-12-09T07:50:40.983Z",
-      "updatedAt": "2026-12-09T23:49:58.002Z"
+      "updatedAt": "2026-12-09T10:43:43.585Z"
     },
     {
       "id": "36176e36-6957-4bff-bbb4-152bf61471d7",
