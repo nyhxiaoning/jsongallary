@@ -1,141 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T03:37:34.624Z",
+  "updatedAt": "2026-12-10T03:46:11.045Z",
   "projects": [
-    {
-      "id": "cee17129-8673-432a-8964-106775807020",
-      "title": "家庭厨房与菜谱管理小程序",
-      "summary": "面向家庭烹饪场景，帮助用户整理个人菜谱与菜品、记录餐厅探店体验，并通过待做清单生成今日菜单。项目支持微信小程序和 Web 双端使用，提供本地数据持久化及 Web 端云端同步能力。",
-      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan1.png",
-      "projectType": "mini-program",
-      "startDate": "",
-      "endDate": "",
-      "role": "待补充：根据实际参与范围填写",
-      "demoUrl": "",
-      "sourceUrl": "https://github.com/nyhxiaoning/weapp-vite-tailwindcss-vue-mini",
-      "tags": [
-        "微信小程序",
-        "Vue 3",
-        "TypeScript",
-        "weapp-vite",
-        "Tailwind CSS",
-        "Cloudflare D1"
-      ],
-      "highlights": [
-        "实现个人菜谱和菜品的创建、编辑、删除、分类与搜索",
-        "支持管理做饭待办清单，并生成和保存今日菜单记录",
-        "实现餐厅探店管理，可记录到店信息、菜品评分和备注",
-        "提供菜品市场，支持分类浏览、维护菜品及将市场菜品加入个人菜谱",
-        "适配微信小程序与 Web 双端，复用 Vue 页面和业务状态",
-        "Web 端支持通过 Cloudflare D1 同步厨房数据"
-      ],
-      "sections": [
-        {
-          "id": "81d039b2-16c0-474c-a879-a96bb07ca36c",
-          "type": "background",
-          "title": "项目背景",
-          "content": "家庭常做菜品、想尝试的菜和探店体验往往分散在备忘录或聊天记录中，做饭时也不容易快速决定菜单。本项目围绕个人和家庭厨房场景，将菜谱整理、做饭计划、菜单记录和餐厅探店信息集中管理，并提供菜品市场作为菜谱灵感来源。"
-        },
-        {
-          "id": "ccac9da5-be7e-48b9-892b-01e30cd6ef44",
-          "type": "features",
-          "title": "项目功能",
-          "content": "项目包含个人厨房、菜品市场、餐厅发现、今日菜单和个人数据概览等模块。",
-          "items": [
-            "个人菜谱管理：新增、编辑、删除菜谱，管理菜品及自定义分类",
-            "菜品管理：按菜谱和分类整理菜品，支持搜索、评分和备注",
-            "做饭待办：将菜品加入清单、调整份数、标记完成并生成今日菜单",
-            "菜单记录：保存已生成的菜单及历史记录",
-            "餐厅探店：维护餐厅信息、到店次数、探店菜品、评分和备注",
-            "菜品市场：按主题分类浏览和管理菜品，并复制到指定个人菜谱",
-            "个人概览：查看菜谱、家常菜、探店餐厅和待做份数统计"
-          ]
-        },
-        {
-          "id": "13b10414-b805-41fb-bc7c-97f2b2540c13",
-          "type": "tech-stack",
-          "title": "技术栈",
-          "content": "采用 Vue 与 TypeScript 构建业务界面和状态管理，通过 weapp-vite 支持微信小程序与 Web 构建，并使用 Cloudflare Workers 与 D1 为 Web 端提供云端数据接口。",
-          "items": [
-            "Vue 3",
-            "TypeScript",
-            "weapp-vite",
-            "wevu",
-            "Tailwind CSS",
-            "SCSS",
-            "Vite",
-            "微信小程序",
-            "Cloudflare Workers",
-            "Cloudflare D1"
-          ]
-        },
-        {
-          "id": "98c6af2c-0ef4-47ea-854e-4ab345ddfa5f",
-          "type": "core-tech",
-          "title": "核心技术",
-          "content": "使用 weapp-vite 和 Vue SFC 组织页面，通过 wevu 管理跨端响应式状态；将菜谱、菜品、待办、探店和市场数据集中在厨房状态中，并通过存储服务持久化。微信小程序端使用小程序本地存储，Web 端在本地存储基础上提供 Cloudflare D1 云端同步。项目同时维护小程序与 Web 构建配置，并针对 Web 端处理 wevu 兼容入口和样式构建。"
-        },
-        {
-          "id": "27554156-2c0c-4170-8be2-7023f2332061",
-          "type": "gallery",
-          "title": "项目图示",
-          "content": "可补充微信小程序和 Web 端的厨房首页、菜品市场、餐厅探店及菜单记录页面截图。",
-          "images": [
-            {
-              "id": "705b1295-6b21-4c62-b6d0-e22923ed7830",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan1.png",
-              "alt": "我的厨房",
-              "caption": "我的厨房"
-            },
-            {
-              "id": "531e8611-e33b-4517-9ae5-86a2b201c751",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan2.png",
-              "alt": "菜品市场",
-              "caption": "菜品市场"
-            },
-            {
-              "id": "c2907a70-8568-461a-a800-aca8b52c1930",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan3.png",
-              "alt": "饮食记录",
-              "caption": "饮食记录"
-            },
-            {
-              "id": "aad51ec6-372c-413e-8825-a7ab55b5445c",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan4.png",
-              "alt": "发现餐厅",
-              "caption": "发现餐厅"
-            },
-            {
-              "id": "9410907b-fd49-4bae-9ee5-88e5082c7937",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan5.png",
-              "alt": "个人数据中心",
-              "caption": "个人数据中心"
-            }
-          ]
-        },
-        {
-          "id": "d01f1833-87a1-443f-abcf-e0d2666ba34c",
-          "type": "results",
-          "title": "项目成果",
-          "content": "仓库包含微信小程序与 Web 双端页面、业务状态和存储实现，并提供对应构建、产物校验及部署脚本。用户可在同一项目中完成菜谱维护、做饭计划、菜单记录和探店管理。用户量、使用频次、性能指标及线上部署情况需结合实际数据补充。"
-        },
-        {
-          "id": "e0ab242b-c014-4237-b7b8-01a1cee4e0d1",
-          "type": "responsibilities",
-          "title": "个人职责",
-          "content": "仓库无法确认具体个人分工。面试时可按实际经历补充：负责的页面与模块、数据模型和状态管理、双端适配、云同步方案、部署流程，以及独立完成或协作完成的工作。"
-        },
-        {
-          "id": "69895581-213b-4ef8-aeb1-f248d736aa8c",
-          "type": "retrospective",
-          "title": "项目复盘",
-          "content": "项目将多个家庭烹饪环节整合到统一的数据模型和界面中，也实践了微信小程序与 Web 双端复用。后续可以补充更清晰的账号与家庭成员机制、同步冲突处理、图片上传和数据备份能力，并通过真实使用数据验证核心功能的易用性。"
-        }
-      ],
-      "status": "published",
-      "createdAt": "2026-12-10T01:17:05.666Z",
-      "updatedAt": "2026-12-10T03:10:05.590Z"
-    },
     {
       "id": "4eb186f5-86b8-4065-87f3-dbceaaa272a6",
       "title": "Nest-Admin-Soybean PixelArt 创作者平台",
@@ -293,6 +159,402 @@
       "status": "published",
       "createdAt": "2026-12-10T01:11:54.114Z",
       "updatedAt": "2026-12-10T03:37:26.338Z"
+    },
+    {
+      "id": "628e7cd4-97b1-4c20-9194-863dadbbb5a9",
+      "title": "小青盒便利店管理后台",
+      "summary": "面向便利店总部与门店运营人员的全栈管理平台，支持组织、门店、权限、库存及小票抽奖等业务管理。通过统一的后台界面和 REST API，帮助运营人员按组织管理日常数据，并支持本地 QA 与生产环境部署。",
+      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe1.png",
+      "projectType": "web",
+      "startDate": "",
+      "endDate": "",
+      "role": "项目开发与维护（具体个人职责范围待确认）",
+      "demoUrl": "https://henryning.top",
+      "sourceUrl": "",
+      "tags": [
+        "便利店运营",
+        "管理后台",
+        "React",
+        "NestJS",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "RBAC",
+        "Docker"
+      ],
+      "highlights": [
+        "实现 React 管理前端与 NestJS REST API 的前后端分离架构。",
+        "建立用户、角色、权限位和菜单授权组成的 RBAC 权限体系，并支持按组织与门店管理数据。",
+        "支持门店小票抽奖业务，包含奖品库存、抽奖记录、核销及库存补偿等流程。",
+        "以 OpenAPI 契约和 Drizzle 数据库迁移作为 API 与数据结构的维护依据。",
+        "提供本地 QA 与生产部署脚本，覆盖数据库迁移、幂等初始化、健康检查及部署回退流程。",
+        "生产环境通过现有 Nginx 提供 HTTPS 入口，API 与 PostgreSQL 不直接开放公网端口。"
+      ],
+      "sections": [
+        {
+          "id": "bbaa4050-ce92-4a85-ba06-8b7422e839ca",
+          "type": "background",
+          "title": "项目背景",
+          "content": "项目用于支持便利店总部及多个门店的日常运营管理。总部需要维护组织和门店关系、账号权限及运营数据；门店侧需要使用小票抽奖等业务能力。项目将运营管理界面、业务 API 和数据库初始化流程统一维护，减少多门店数据管理与部署操作中的重复工作。"
+        },
+        {
+          "id": "392894f5-26eb-4314-bcf2-f1c11d123406",
+          "type": "features",
+          "title": "项目功能",
+          "content": "围绕管理后台、组织权限和门店运营业务提供功能模块；具体页面以当前仓库实现和 API 契约为准。",
+          "items": [
+            "用户、角色与菜单授权管理",
+            "基于组织及门店关系的数据管理",
+            "门店与总部组织初始化及关联",
+            "小票抽奖、奖品库存与抽奖记录管理",
+            "抽奖核销及相关库存状态处理",
+            "管理后台通用表格、表单与数据视图",
+            "Swagger API 文档与健康检查接口",
+            "数据库迁移、初始化种子数据与演示数据维护"
+          ]
+        },
+        {
+          "id": "5a36a4eb-a647-44fc-887c-1cd129e699a0",
+          "type": "tech-stack",
+          "title": "技术栈",
+          "content": "采用 React SPA、NestJS API 和 PostgreSQL 数据库的前后端分离方案，通过 Docker Compose 编排本地及生产服务。",
+          "items": [
+            "React 19",
+            "TypeScript",
+            "Vite",
+            "HeroUI",
+            "TanStack Router",
+            "TanStack Query",
+            "NestJS 11",
+            "PostgreSQL",
+            "Drizzle ORM",
+            "JWT",
+            "OpenAPI / Swagger",
+            "Docker Compose",
+            "Nginx"
+          ]
+        },
+        {
+          "id": "68296625-2c24-4015-8186-a05fa8dd28cd",
+          "type": "core-tech",
+          "title": "核心技术",
+          "content": "前端以 React SPA 提供管理界面，通过同源 /api 路径访问 NestJS REST API。后端通过 OpenAPI 契约描述接口，并使用 Drizzle ORM 和版本化迁移管理 PostgreSQL 结构。身份认证使用 JWT 双令牌；授权结合用户、角色、权限位及菜单授权。门店业务数据与组织关系关联，用于支撑多组织运营。部署脚本按环境执行构建、迁移、初始化和健康检查；生产 API 与数据库仅在 Docker 内部网络访问，由现有 Nginx 代理前端 HTTPS 流量。"
+        },
+        {
+          "id": "5ad627ad-d9fa-45dd-a64e-18b311bd5357",
+          "type": "results",
+          "title": "项目成果",
+          "content": "形成一套可在本地 QA 和生产环境运行的全栈管理系统，并提供可重复执行的初始化及部署流程。项目种子数据支持创建总部和 5 个商场组织、绑定门店，并为每个商场初始化 4 种奖品库存。部署方案支持健康检查、数据库备份及应用镜像回退；仓库资料未提供用户规模、性能提升或业务营收等量化指标。"
+        },
+        {
+          "id": "c381395e-b062-47ea-9658-0de43daef0dc",
+          "type": "responsibilities",
+          "title": "个人职责",
+          "content": "仓库包含前端、后端、数据库迁移、初始化脚本及部署配置。仅凭仓库内容无法准确区分个人与团队的具体贡献；可确认的项目工作范围包括管理后台与 API 开发维护、业务数据建模、权限和抽奖流程实现，以及容器化部署支持。"
+        },
+        {
+          "id": "b3ed5f1a-9e19-41ad-b980-8d51b24c7870",
+          "type": "retrospective",
+          "title": "项目复盘",
+          "content": "将 API 契约、数据库迁移和种子数据作为明确的维护边界，有助于不同前端消费同一套后端能力，也让新环境初始化更可重复。权限和门店组织关系是多门店场景的基础，应持续确保接口层对数据范围进行校验。后续可补充真实业务使用数据、接口性能指标和自动化端到端验证结果，并在功能迭代中持续审查迁移兼容性、备份恢复流程及门店数据隔离。"
+        },
+        {
+          "id": "478ec393-f41e-4f84-80a7-bae962fe364b",
+          "type": "gallery",
+          "title": "项目图例",
+          "content": "",
+          "items": [],
+          "images": [
+            {
+              "id": "db83f04f-401d-4305-b481-5ad8adfe5ccb",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe1.png",
+              "alt": "整体系统功能图",
+              "caption": "登录RBAC管理"
+            },
+            {
+              "id": "6bbb5193-d737-4737-badb-0e2ed9c1d100",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe2.png",
+              "alt": "组织架构权限",
+              "caption": "权限管理图"
+            },
+            {
+              "id": "b907c38f-c0b4-462d-b15d-607f7cabf9da",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe3.png",
+              "alt": "库存管理模块图",
+              "caption": "库存管理模块和自动调整库存记录运维展示,导出运维每日数据"
+            },
+            {
+              "id": "e1c95e06-0c41-486b-9a25-d4b1f152d182",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe4.png",
+              "alt": "小票核心模块设计,小票核心模块的中奖设计,小票核销,小票管理",
+              "caption": "小票核心模块设计,小票核心模块的中奖设计,小票核销,小票管理"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "createdAt": "2026-12-09T06:36:23.852Z",
+      "updatedAt": "2026-12-10T03:37:03.736Z"
+    },
+    {
+      "id": "36176e36-6957-4bff-bbb4-152bf61471d7",
+      "title": "模版电商管理后台与内容工作台",
+      "summary": "面向电商运营人员的管理后台，覆盖商品、分类、订单、会员及首页内容配置等日常运营流程。当前版本还扩展了文档编辑、素材管理和标签配置能力，为内容沉淀与编辑提供统一工作台。",
+      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/java1.png",
+      "projectType": "web",
+      "startDate": "",
+      "endDate": "",
+      "role": "全栈开发",
+      "demoUrl": "",
+      "sourceUrl": "https://gitee.com/nyhxiaoning/vue3-admin.git",
+      "tags": [
+        "Java8",
+        "Spring Boot 2.7",
+        "MyBatis",
+        "MySQL",
+        "Redis",
+        "Docker-Compose",
+        "Vue 3",
+        "JavaScript",
+        "Vue Router",
+        "Vite",
+        "Element Plus",
+        "Axios",
+        "Vditor",
+        "电商管理后台",
+        "内容管理"
+      ],
+      "highlights": [
+        "实现商品、商品分类、轮播图和首页商品配置等电商运营管理功能",
+        "覆盖订单查询、详情查看、配货、出库和关闭等订单处理流程",
+        "提供会员管理、管理员账户资料与密码维护能力",
+        "扩展文档工作台，支持文稿编辑、自动保存、复制、回收站与恢复",
+        "支持短句、金句、典故等素材管理，以及标签和编辑器配置",
+        "采用 Vue Router 懒加载组织页面，并通过 Axios 统一访问后端 API",
+        "当前版本包含登录页和管理后台界面的视觉调整"
+      ],
+      "sections": [
+        {
+          "id": "87a42bff-6a92-4e9e-b9e0-dc6f6d1117b5",
+          "type": "background",
+          "title": "项目背景",
+          "content": "项目基于模版电商系统的管理后台，服务于需要维护商城商品、订单、会员及首页展示内容的运营管理人员。核心目标是将常见商城运营操作集中到统一的 Web 后台；当前代码还增加了文档与资料管理能力，扩展为兼顾电商运营和内容整理的管理工具。"
+        },
+        {
+          "id": "7cba7cea-0761-4b67-8f90-43e426d5c4cc",
+          "type": "features",
+          "title": "项目功能",
+          "content": "围绕电商日常运营和内容管理组织功能，页面通过路由拆分，业务数据经统一请求层与后端交互。",
+          "items": [
+            "管理员登录与验证码交互",
+            "首页经营数据展示",
+            "轮播图管理",
+            "首页热门、新品及推荐商品配置",
+            "商品分类查询、编辑、删除与分页",
+            "商品新增、编辑、查询及上下架管理",
+            "订单列表、订单详情、配货、出库与关闭",
+            "会员查询、状态管理",
+            "管理员资料与密码维护",
+            "文档工作台、文稿编辑、自动保存、复制、回收站与恢复",
+            "文档素材管理、标签管理与编辑器设置"
+          ]
+        },
+        {
+          "id": "201fc207-44b5-4b4f-b0b7-0f5359ea1d08",
+          "type": "tech-stack",
+          "title": "技术栈",
+          "content": "前端使用 Vue 3 构建单页管理应用，采用 Vite 开发与构建，通过 Vue Router 管理页面路由，并使用 Axios 对接管理端 API。\n后端使用 Java 8 + Spring Boot 2.7 + Spring MVC + MyBatis + MySQL + Redis，配套 Maven、HikariCP、Swagger、Lombok 和 Docker Compose。",
+          "items": [
+            "Java8",
+            "Spring Boot 2.7",
+            "MyBatis",
+            "Redis",
+            "Vue 3",
+            "JavaScript",
+            "Vite 2",
+            "Vue Router 4",
+            "Element Plus",
+            "Axios",
+            "Vditor",
+            "ECharts",
+            "WangEditor"
+          ]
+        },
+        {
+          "id": "ded10b53-6d64-4a10-b43a-389ee5e38716",
+          "type": "core-tech",
+          "title": "核心技术",
+          "content": "页面按业务模块拆分，并通过 Vue Router 懒加载路由组件；商品、分类、订单等模块以独立页面承载查询、分页和业务操作。Axios 请求层统一设置 API 前缀、凭证与 token 请求头，并配置响应拦截处理。编辑器模块使用 Vditor 提供 Markdown 编辑和预览能力，通过定时保存降低编辑内容丢失风险，同时接入素材插入、图片上传和本地化资源。开发环境使用 Vite 代理将 /api 请求转发至管理端服务，并为 Vditor 静态资源提供本地访问支持。"
+        },
+        {
+          "id": "4a8dc35f-f3d0-4b7e-b83d-1154f8403c00",
+          "type": "gallery",
+          "title": "项目图示",
+          "content": "以下为项目 README 中展示的后台系统页面预览。面试展示时建议替换为当前版本的登录页、商品管理页、订单处理页和文档编辑页截图。\n",
+          "images": [
+            {
+              "id": "da4be5fd-3b9e-4f3f-bf05-eb1e0b10e236",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/java2.png",
+              "alt": "NewBee Mall 管理后台页面预览",
+              "caption": "项目说明文档中的后台系统预览图"
+            }
+          ]
+        },
+        {
+          "id": "f06c7ae2-ba16-4420-90cb-1024785216f8",
+          "type": "results",
+          "title": "项目成果",
+          "content": "仓库中已包含电商运营管理模块和文档资料管理模块的前端页面及 API 调用实现，可作为完整的管理后台项目进行演示。当前仓库资料未提供用户规模、业务增长、性能优化前后对比或线上运行数据，因此暂不填写量化指标。"
+        },
+        {
+          "id": "685551af-d54d-4b80-9355-101cc09823e0",
+          "type": "responsibilities",
+          "title": "个人职责",
+          "content": "建议根据本人实际参与情况填写。可从 Vue 页面与组件开发、业务交互实现、API 联调、编辑器接入、界面样式调整和问题排查等方面说明；当前仓库只能证明这些模块存在，不能单独证明具体个人贡献。"
+        },
+        {
+          "id": "455991ed-8391-4e6e-93f3-04aa1715814c",
+          "type": "retrospective",
+          "title": "项目复盘",
+          "content": "项目覆盖了典型电商后台的多类业务流程，也展示了在既有管理系统中扩展内容工具的实践。后续可补充统一的表单校验与错误提示规范、关键流程自动化验证、权限与路由守卫说明，以及可复现的部署和演示环境。后端相关链路: HTTP 请求进入 Spring MVC Controller，参数绑定和校验后交给 Service 处理业务逻辑，再通过 MyBatis Mapper/XML 操作 MySQL，最后返回统一的 Result 响应。管理员和商城用户的 Token 通过自定义注解及 MVC 参数解析器处理。"
+        }
+      ],
+      "status": "published",
+      "createdAt": "2026-12-09T10:06:18.577Z",
+      "updatedAt": "2026-12-10T03:44:37.044Z"
+    },
+    {
+      "id": "cee17129-8673-432a-8964-106775807020",
+      "title": "家庭厨房与菜谱管理小程序",
+      "summary": "面向家庭烹饪场景，帮助用户整理个人菜谱与菜品、记录餐厅探店体验，并通过待做清单生成今日菜单。项目支持微信小程序和 Web 双端使用，提供本地数据持久化及 Web 端云端同步能力。",
+      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan1.png",
+      "projectType": "mini-program",
+      "startDate": "",
+      "endDate": "",
+      "role": "待补充：根据实际参与范围填写",
+      "demoUrl": "",
+      "sourceUrl": "https://github.com/nyhxiaoning/weapp-vite-tailwindcss-vue-mini",
+      "tags": [
+        "微信小程序",
+        "Vue 3",
+        "TypeScript",
+        "weapp-vite",
+        "Tailwind CSS",
+        "Cloudflare D1"
+      ],
+      "highlights": [
+        "实现个人菜谱和菜品的创建、编辑、删除、分类与搜索",
+        "支持管理做饭待办清单，并生成和保存今日菜单记录",
+        "实现餐厅探店管理，可记录到店信息、菜品评分和备注",
+        "提供菜品市场，支持分类浏览、维护菜品及将市场菜品加入个人菜谱",
+        "适配微信小程序与 Web 双端，复用 Vue 页面和业务状态",
+        "Web 端支持通过 Cloudflare D1 同步厨房数据"
+      ],
+      "sections": [
+        {
+          "id": "81d039b2-16c0-474c-a879-a96bb07ca36c",
+          "type": "background",
+          "title": "项目背景",
+          "content": "家庭常做菜品、想尝试的菜和探店体验往往分散在备忘录或聊天记录中，做饭时也不容易快速决定菜单。本项目围绕个人和家庭厨房场景，将菜谱整理、做饭计划、菜单记录和餐厅探店信息集中管理，并提供菜品市场作为菜谱灵感来源。"
+        },
+        {
+          "id": "ccac9da5-be7e-48b9-892b-01e30cd6ef44",
+          "type": "features",
+          "title": "项目功能",
+          "content": "项目包含个人厨房、菜品市场、餐厅发现、今日菜单和个人数据概览等模块。",
+          "items": [
+            "个人菜谱管理：新增、编辑、删除菜谱，管理菜品及自定义分类",
+            "菜品管理：按菜谱和分类整理菜品，支持搜索、评分和备注",
+            "做饭待办：将菜品加入清单、调整份数、标记完成并生成今日菜单",
+            "菜单记录：保存已生成的菜单及历史记录",
+            "餐厅探店：维护餐厅信息、到店次数、探店菜品、评分和备注",
+            "菜品市场：按主题分类浏览和管理菜品，并复制到指定个人菜谱",
+            "个人概览：查看菜谱、家常菜、探店餐厅和待做份数统计"
+          ]
+        },
+        {
+          "id": "13b10414-b805-41fb-bc7c-97f2b2540c13",
+          "type": "tech-stack",
+          "title": "技术栈",
+          "content": "采用 Vue 与 TypeScript 构建业务界面和状态管理，通过 weapp-vite 支持微信小程序与 Web 构建，并使用 Cloudflare Workers 与 D1 为 Web 端提供云端数据接口。",
+          "items": [
+            "Vue 3",
+            "TypeScript",
+            "weapp-vite",
+            "wevu",
+            "Tailwind CSS",
+            "SCSS",
+            "Vite",
+            "微信小程序",
+            "Cloudflare Workers",
+            "Cloudflare D1"
+          ]
+        },
+        {
+          "id": "98c6af2c-0ef4-47ea-854e-4ab345ddfa5f",
+          "type": "core-tech",
+          "title": "核心技术",
+          "content": "使用 weapp-vite 和 Vue SFC 组织页面，通过 wevu 管理跨端响应式状态；将菜谱、菜品、待办、探店和市场数据集中在厨房状态中，并通过存储服务持久化。微信小程序端使用小程序本地存储，Web 端在本地存储基础上提供 Cloudflare D1 云端同步。项目同时维护小程序与 Web 构建配置，并针对 Web 端处理 wevu 兼容入口和样式构建。"
+        },
+        {
+          "id": "27554156-2c0c-4170-8be2-7023f2332061",
+          "type": "gallery",
+          "title": "项目图示",
+          "content": "可补充微信小程序和 Web 端的厨房首页、菜品市场、餐厅探店及菜单记录页面截图。",
+          "images": [
+            {
+              "id": "705b1295-6b21-4c62-b6d0-e22923ed7830",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan1.png",
+              "alt": "我的厨房",
+              "caption": "我的厨房"
+            },
+            {
+              "id": "531e8611-e33b-4517-9ae5-86a2b201c751",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan2.png",
+              "alt": "菜品市场",
+              "caption": "菜品市场"
+            },
+            {
+              "id": "c2907a70-8568-461a-a800-aca8b52c1930",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan3.png",
+              "alt": "饮食记录",
+              "caption": "饮食记录"
+            },
+            {
+              "id": "aad51ec6-372c-413e-8825-a7ab55b5445c",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan4.png",
+              "alt": "发现餐厅",
+              "caption": "发现餐厅"
+            },
+            {
+              "id": "9410907b-fd49-4bae-9ee5-88e5082c7937",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/chifan5.png",
+              "alt": "个人数据中心",
+              "caption": "个人数据中心"
+            }
+          ]
+        },
+        {
+          "id": "d01f1833-87a1-443f-abcf-e0d2666ba34c",
+          "type": "results",
+          "title": "项目成果",
+          "content": "仓库包含微信小程序与 Web 双端页面、业务状态和存储实现，并提供对应构建、产物校验及部署脚本。用户可在同一项目中完成菜谱维护、做饭计划、菜单记录和探店管理。用户量、使用频次、性能指标及线上部署情况需结合实际数据补充。"
+        },
+        {
+          "id": "e0ab242b-c014-4237-b7b8-01a1cee4e0d1",
+          "type": "responsibilities",
+          "title": "个人职责",
+          "content": "仓库无法确认具体个人分工。面试时可按实际经历补充：负责的页面与模块、数据模型和状态管理、双端适配、云同步方案、部署流程，以及独立完成或协作完成的工作。"
+        },
+        {
+          "id": "69895581-213b-4ef8-aeb1-f248d736aa8c",
+          "type": "retrospective",
+          "title": "项目复盘",
+          "content": "项目将多个家庭烹饪环节整合到统一的数据模型和界面中，也实践了微信小程序与 Web 双端复用。后续可以补充更清晰的账号与家庭成员机制、同步冲突处理、图片上传和数据备份能力，并通过真实使用数据验证核心功能的易用性。"
+        }
+      ],
+      "status": "published",
+      "createdAt": "2026-12-10T01:17:05.666Z",
+      "updatedAt": "2026-12-10T03:10:05.590Z"
     },
     {
       "id": "39c7f666-b73d-4508-8994-1ba01d7c5c10",
@@ -540,123 +802,6 @@
       "updatedAt": "2026-12-09T10:43:43.585Z"
     },
     {
-      "id": "36176e36-6957-4bff-bbb4-152bf61471d7",
-      "title": "模版电商管理后台与内容工作台",
-      "summary": "面向电商运营人员的管理后台，覆盖商品、分类、订单、会员及首页内容配置等日常运营流程。当前版本还扩展了文档编辑、素材管理和标签配置能力，为内容沉淀与编辑提供统一工作台。",
-      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/java1.png",
-      "projectType": "web",
-      "startDate": "",
-      "endDate": "",
-      "role": "全栈开发",
-      "demoUrl": "",
-      "sourceUrl": "https://gitee.com/nyhxiaoning/vue3-admin.git",
-      "tags": [
-        "Vue 3",
-        "JavaScript",
-        "Vue Router",
-        "Vite",
-        "Element Plus",
-        "Axios",
-        "Vditor",
-        "电商管理后台",
-        "内容管理"
-      ],
-      "highlights": [
-        "实现商品、商品分类、轮播图和首页商品配置等电商运营管理功能",
-        "覆盖订单查询、详情查看、配货、出库和关闭等订单处理流程",
-        "提供会员管理、管理员账户资料与密码维护能力",
-        "扩展文档工作台，支持文稿编辑、自动保存、复制、回收站与恢复",
-        "支持短句、金句、典故等素材管理，以及标签和编辑器配置",
-        "采用 Vue Router 懒加载组织页面，并通过 Axios 统一访问后端 API",
-        "当前版本包含登录页和管理后台界面的视觉调整"
-      ],
-      "sections": [
-        {
-          "id": "87a42bff-6a92-4e9e-b9e0-dc6f6d1117b5",
-          "type": "background",
-          "title": "项目背景",
-          "content": "项目基于模版电商系统的管理后台，服务于需要维护商城商品、订单、会员及首页展示内容的运营管理人员。核心目标是将常见商城运营操作集中到统一的 Web 后台；当前代码还增加了文档与资料管理能力，扩展为兼顾电商运营和内容整理的管理工具。"
-        },
-        {
-          "id": "7cba7cea-0761-4b67-8f90-43e426d5c4cc",
-          "type": "features",
-          "title": "项目功能",
-          "content": "围绕电商日常运营和内容管理组织功能，页面通过路由拆分，业务数据经统一请求层与后端交互。",
-          "items": [
-            "管理员登录与验证码交互",
-            "首页经营数据展示",
-            "轮播图管理",
-            "首页热门、新品及推荐商品配置",
-            "商品分类查询、编辑、删除与分页",
-            "商品新增、编辑、查询及上下架管理",
-            "订单列表、订单详情、配货、出库与关闭",
-            "会员查询、状态管理",
-            "管理员资料与密码维护",
-            "文档工作台、文稿编辑、自动保存、复制、回收站与恢复",
-            "文档素材管理、标签管理与编辑器设置"
-          ]
-        },
-        {
-          "id": "201fc207-44b5-4b4f-b0b7-0f5359ea1d08",
-          "type": "tech-stack",
-          "title": "技术栈",
-          "content": "前端使用 Vue 3 构建单页管理应用，采用 Vite 开发与构建，通过 Vue Router 管理页面路由，并使用 Axios 对接管理端 API。\n后端使用 Java 8 + Spring Boot 2.7 + Spring MVC + MyBatis + MySQL + Redis，配套 Maven、HikariCP、Swagger、Lombok 和 Docker Compose。",
-          "items": [
-            "Vue 3",
-            "JavaScript",
-            "Vite 2",
-            "Vue Router 4",
-            "Element Plus",
-            "Axios",
-            "Vditor",
-            "ECharts",
-            "WangEditor"
-          ]
-        },
-        {
-          "id": "ded10b53-6d64-4a10-b43a-389ee5e38716",
-          "type": "core-tech",
-          "title": "核心技术",
-          "content": "页面按业务模块拆分，并通过 Vue Router 懒加载路由组件；商品、分类、订单等模块以独立页面承载查询、分页和业务操作。Axios 请求层统一设置 API 前缀、凭证与 token 请求头，并配置响应拦截处理。编辑器模块使用 Vditor 提供 Markdown 编辑和预览能力，通过定时保存降低编辑内容丢失风险，同时接入素材插入、图片上传和本地化资源。开发环境使用 Vite 代理将 /api 请求转发至管理端服务，并为 Vditor 静态资源提供本地访问支持。"
-        },
-        {
-          "id": "4a8dc35f-f3d0-4b7e-b83d-1154f8403c00",
-          "type": "gallery",
-          "title": "项目图示",
-          "content": "以下为项目 README 中展示的后台系统页面预览。面试展示时建议替换为当前版本的登录页、商品管理页、订单处理页和文档编辑页截图。\n",
-          "images": [
-            {
-              "id": "da4be5fd-3b9e-4f3f-bf05-eb1e0b10e236",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/java2.png",
-              "alt": "NewBee Mall 管理后台页面预览",
-              "caption": "项目说明文档中的后台系统预览图"
-            }
-          ]
-        },
-        {
-          "id": "f06c7ae2-ba16-4420-90cb-1024785216f8",
-          "type": "results",
-          "title": "项目成果",
-          "content": "仓库中已包含电商运营管理模块和文档资料管理模块的前端页面及 API 调用实现，可作为完整的管理后台项目进行演示。当前仓库资料未提供用户规模、业务增长、性能优化前后对比或线上运行数据，因此暂不填写量化指标。"
-        },
-        {
-          "id": "685551af-d54d-4b80-9355-101cc09823e0",
-          "type": "responsibilities",
-          "title": "个人职责",
-          "content": "建议根据本人实际参与情况填写。可从 Vue 页面与组件开发、业务交互实现、API 联调、编辑器接入、界面样式调整和问题排查等方面说明；当前仓库只能证明这些模块存在，不能单独证明具体个人贡献。"
-        },
-        {
-          "id": "455991ed-8391-4e6e-93f3-04aa1715814c",
-          "type": "retrospective",
-          "title": "项目复盘",
-          "content": "项目覆盖了典型电商后台的多类业务流程，也展示了在既有管理系统中扩展内容工具的实践。后续可补充统一的表单校验与错误提示规范、关键流程自动化验证、权限与路由守卫说明，以及可复现的部署和演示环境。后端相关链路: HTTP 请求进入 Spring MVC Controller，参数绑定和校验后交给 Service 处理业务逻辑，再通过 MyBatis Mapper/XML 操作 MySQL，最后返回统一的 Result 响应。管理员和商城用户的 Token 通过自定义注解及 MVC 参数解析器处理。"
-        }
-      ],
-      "status": "published",
-      "createdAt": "2026-12-09T10:06:18.577Z",
-      "updatedAt": "2026-12-10T03:36:49.777Z"
-    },
-    {
       "id": "c1790605-c558-47bf-81cb-37b4a502d709",
       "title": "Cairn",
       "summary": "Cairn 是一款本地优先的 AI 阅读桌面应用，帮助读者把自己拥有的电子书转化为按阅读预算组织、带章节来源的学习路径。读者可以逐站阅读幻灯片和旁白，也可以通过伴读 Agent 按需查阅书籍内容，并查看回答所依据的来源。\n参考了一些市面上的阅读陪伴工具",
@@ -793,141 +938,6 @@
       "status": "published",
       "createdAt": "2026-12-09T07:51:57.248Z",
       "updatedAt": "2026-12-09T08:30:12.832Z"
-    },
-    {
-      "id": "628e7cd4-97b1-4c20-9194-863dadbbb5a9",
-      "title": "小青盒便利店管理后台",
-      "summary": "面向便利店总部与门店运营人员的全栈管理平台，支持组织、门店、权限、库存及小票抽奖等业务管理。通过统一的后台界面和 REST API，帮助运营人员按组织管理日常数据，并支持本地 QA 与生产环境部署。",
-      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe1.png",
-      "projectType": "web",
-      "startDate": "",
-      "endDate": "",
-      "role": "项目开发与维护（具体个人职责范围待确认）",
-      "demoUrl": "https://henryning.top",
-      "sourceUrl": "",
-      "tags": [
-        "便利店运营",
-        "管理后台",
-        "React",
-        "NestJS",
-        "PostgreSQL",
-        "Drizzle ORM",
-        "RBAC",
-        "Docker"
-      ],
-      "highlights": [
-        "实现 React 管理前端与 NestJS REST API 的前后端分离架构。",
-        "建立用户、角色、权限位和菜单授权组成的 RBAC 权限体系，并支持按组织与门店管理数据。",
-        "支持门店小票抽奖业务，包含奖品库存、抽奖记录、核销及库存补偿等流程。",
-        "以 OpenAPI 契约和 Drizzle 数据库迁移作为 API 与数据结构的维护依据。",
-        "提供本地 QA 与生产部署脚本，覆盖数据库迁移、幂等初始化、健康检查及部署回退流程。",
-        "生产环境通过现有 Nginx 提供 HTTPS 入口，API 与 PostgreSQL 不直接开放公网端口。"
-      ],
-      "sections": [
-        {
-          "id": "bbaa4050-ce92-4a85-ba06-8b7422e839ca",
-          "type": "background",
-          "title": "项目背景",
-          "content": "项目用于支持便利店总部及多个门店的日常运营管理。总部需要维护组织和门店关系、账号权限及运营数据；门店侧需要使用小票抽奖等业务能力。项目将运营管理界面、业务 API 和数据库初始化流程统一维护，减少多门店数据管理与部署操作中的重复工作。"
-        },
-        {
-          "id": "392894f5-26eb-4314-bcf2-f1c11d123406",
-          "type": "features",
-          "title": "项目功能",
-          "content": "围绕管理后台、组织权限和门店运营业务提供功能模块；具体页面以当前仓库实现和 API 契约为准。",
-          "items": [
-            "用户、角色与菜单授权管理",
-            "基于组织及门店关系的数据管理",
-            "门店与总部组织初始化及关联",
-            "小票抽奖、奖品库存与抽奖记录管理",
-            "抽奖核销及相关库存状态处理",
-            "管理后台通用表格、表单与数据视图",
-            "Swagger API 文档与健康检查接口",
-            "数据库迁移、初始化种子数据与演示数据维护"
-          ]
-        },
-        {
-          "id": "5a36a4eb-a647-44fc-887c-1cd129e699a0",
-          "type": "tech-stack",
-          "title": "技术栈",
-          "content": "采用 React SPA、NestJS API 和 PostgreSQL 数据库的前后端分离方案，通过 Docker Compose 编排本地及生产服务。",
-          "items": [
-            "React 19",
-            "TypeScript",
-            "Vite",
-            "HeroUI",
-            "TanStack Router",
-            "TanStack Query",
-            "NestJS 11",
-            "PostgreSQL",
-            "Drizzle ORM",
-            "JWT",
-            "OpenAPI / Swagger",
-            "Docker Compose",
-            "Nginx"
-          ]
-        },
-        {
-          "id": "68296625-2c24-4015-8186-a05fa8dd28cd",
-          "type": "core-tech",
-          "title": "核心技术",
-          "content": "前端以 React SPA 提供管理界面，通过同源 /api 路径访问 NestJS REST API。后端通过 OpenAPI 契约描述接口，并使用 Drizzle ORM 和版本化迁移管理 PostgreSQL 结构。身份认证使用 JWT 双令牌；授权结合用户、角色、权限位及菜单授权。门店业务数据与组织关系关联，用于支撑多组织运营。部署脚本按环境执行构建、迁移、初始化和健康检查；生产 API 与数据库仅在 Docker 内部网络访问，由现有 Nginx 代理前端 HTTPS 流量。"
-        },
-        {
-          "id": "5ad627ad-d9fa-45dd-a64e-18b311bd5357",
-          "type": "results",
-          "title": "项目成果",
-          "content": "形成一套可在本地 QA 和生产环境运行的全栈管理系统，并提供可重复执行的初始化及部署流程。项目种子数据支持创建总部和 5 个商场组织、绑定门店，并为每个商场初始化 4 种奖品库存。部署方案支持健康检查、数据库备份及应用镜像回退；仓库资料未提供用户规模、性能提升或业务营收等量化指标。"
-        },
-        {
-          "id": "c381395e-b062-47ea-9658-0de43daef0dc",
-          "type": "responsibilities",
-          "title": "个人职责",
-          "content": "仓库包含前端、后端、数据库迁移、初始化脚本及部署配置。仅凭仓库内容无法准确区分个人与团队的具体贡献；可确认的项目工作范围包括管理后台与 API 开发维护、业务数据建模、权限和抽奖流程实现，以及容器化部署支持。"
-        },
-        {
-          "id": "b3ed5f1a-9e19-41ad-b980-8d51b24c7870",
-          "type": "retrospective",
-          "title": "项目复盘",
-          "content": "将 API 契约、数据库迁移和种子数据作为明确的维护边界，有助于不同前端消费同一套后端能力，也让新环境初始化更可重复。权限和门店组织关系是多门店场景的基础，应持续确保接口层对数据范围进行校验。后续可补充真实业务使用数据、接口性能指标和自动化端到端验证结果，并在功能迭代中持续审查迁移兼容性、备份恢复流程及门店数据隔离。"
-        },
-        {
-          "id": "478ec393-f41e-4f84-80a7-bae962fe364b",
-          "type": "gallery",
-          "title": "项目图例",
-          "content": "",
-          "items": [],
-          "images": [
-            {
-              "id": "db83f04f-401d-4305-b481-5ad8adfe5ccb",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe1.png",
-              "alt": "整体系统功能图",
-              "caption": "登录RBAC管理"
-            },
-            {
-              "id": "6bbb5193-d737-4737-badb-0e2ed9c1d100",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe2.png",
-              "alt": "组织架构权限",
-              "caption": "权限管理图"
-            },
-            {
-              "id": "b907c38f-c0b4-462d-b15d-607f7cabf9da",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe3.png",
-              "alt": "库存管理模块图",
-              "caption": "库存管理模块和自动调整库存记录运维展示,导出运维每日数据"
-            },
-            {
-              "id": "e1c95e06-0c41-486b-9a25-d4b1f152d182",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/qinghe4.png",
-              "alt": "小票核心模块设计,小票核心模块的中奖设计,小票核销,小票管理",
-              "caption": "小票核心模块设计,小票核心模块的中奖设计,小票核销,小票管理"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "createdAt": "2026-12-09T06:36:23.852Z",
-      "updatedAt": "2026-12-10T03:37:03.736Z"
     }
   ]
 }
