@@ -1,7 +1,134 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T03:46:11.045Z",
+  "updatedAt": "2026-12-11T05:14:36.283Z",
   "projects": [
+    {
+      "id": "36176e36-6957-4bff-bbb4-152bf61471d7",
+      "title": "模版电商管理后台与内容工作台",
+      "summary": "面向电商运营人员的管理后台，覆盖商品、分类、订单、会员及首页内容配置等日常运营流程。当前版本还扩展了文档编辑、素材管理和标签配置能力，为内容沉淀与编辑提供统一工作台。",
+      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/java1.png",
+      "projectType": "web",
+      "startDate": "",
+      "endDate": "",
+      "role": "全栈开发",
+      "demoUrl": "",
+      "sourceUrl": "https://gitee.com/nyhxiaoning/vue3-admin.git",
+      "tags": [
+        "Java8",
+        "Spring Boot 2.7",
+        "MyBatis",
+        "MySQL",
+        "Redis",
+        "Docker-Compose",
+        "Vue 3",
+        "JavaScript",
+        "Vue Router",
+        "Vite",
+        "Element Plus",
+        "Axios",
+        "Vditor",
+        "电商管理后台",
+        "内容管理"
+      ],
+      "highlights": [
+        "实现商品、商品分类、轮播图和首页商品配置等电商运营管理功能",
+        "覆盖订单查询、详情查看、配货、出库和关闭等订单处理流程",
+        "提供会员管理、管理员账户资料与密码维护能力",
+        "扩展文档工作台，支持文稿编辑、自动保存、复制、回收站与恢复",
+        "支持短句、金句、典故等素材管理，以及标签和编辑器配置",
+        "采用 Vue Router 懒加载组织页面，并通过 Axios 统一访问后端 API",
+        "当前版本包含登录页和管理后台界面的视觉调整"
+      ],
+      "sections": [
+        {
+          "id": "87a42bff-6a92-4e9e-b9e0-dc6f6d1117b5",
+          "type": "background",
+          "title": "项目背景",
+          "content": "项目基于模版电商系统的管理后台，服务于需要维护商城商品、订单、会员及首页展示内容的运营管理人员。核心目标是将常见商城运营操作集中到统一的 Web 后台；当前代码还增加了文档与资料管理能力，扩展为兼顾电商运营和内容整理的管理工具。"
+        },
+        {
+          "id": "7cba7cea-0761-4b67-8f90-43e426d5c4cc",
+          "type": "features",
+          "title": "项目功能",
+          "content": "围绕电商日常运营和内容管理组织功能，页面通过路由拆分，业务数据经统一请求层与后端交互。",
+          "items": [
+            "管理员登录与验证码交互",
+            "首页经营数据展示",
+            "轮播图管理",
+            "首页热门、新品及推荐商品配置",
+            "商品分类查询、编辑、删除与分页",
+            "商品新增、编辑、查询及上下架管理",
+            "订单列表、订单详情、配货、出库与关闭",
+            "会员查询、状态管理",
+            "管理员资料与密码维护",
+            "文档工作台、文稿编辑、自动保存、复制、回收站与恢复",
+            "文档素材管理、标签管理与编辑器设置"
+          ]
+        },
+        {
+          "id": "201fc207-44b5-4b4f-b0b7-0f5359ea1d08",
+          "type": "tech-stack",
+          "title": "技术栈",
+          "content": "前端使用 Vue 3 构建单页管理应用，采用 Vite 开发与构建，通过 Vue Router 管理页面路由，并使用 Axios 对接管理端 API。\n后端使用 Java 8 + Spring Boot 2.7 + Spring MVC + MyBatis + MySQL + Redis，配套 Maven、HikariCP、Swagger、Lombok 和 Docker Compose。",
+          "items": [
+            "Java8",
+            "Spring Boot 2.7",
+            "MyBatis",
+            "Redis",
+            "Vue 3",
+            "JavaScript",
+            "Vite 2",
+            "Vue Router 4",
+            "Element Plus",
+            "Axios",
+            "Vditor",
+            "ECharts",
+            "WangEditor"
+          ]
+        },
+        {
+          "id": "ded10b53-6d64-4a10-b43a-389ee5e38716",
+          "type": "core-tech",
+          "title": "核心技术",
+          "content": "页面按业务模块拆分，并通过 Vue Router 懒加载路由组件；商品、分类、订单等模块以独立页面承载查询、分页和业务操作。Axios 请求层统一设置 API 前缀、凭证与 token 请求头，并配置响应拦截处理。编辑器模块使用 Vditor 提供 Markdown 编辑和预览能力，通过定时保存降低编辑内容丢失风险，同时接入素材插入、图片上传和本地化资源。开发环境使用 Vite 代理将 /api 请求转发至管理端服务，并为 Vditor 静态资源提供本地访问支持。"
+        },
+        {
+          "id": "4a8dc35f-f3d0-4b7e-b83d-1154f8403c00",
+          "type": "gallery",
+          "title": "项目图示",
+          "content": "以下为项目 README 中展示的后台系统页面预览。面试展示时建议替换为当前版本的登录页、商品管理页、订单处理页和文档编辑页截图。\n",
+          "images": [
+            {
+              "id": "da4be5fd-3b9e-4f3f-bf05-eb1e0b10e236",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/java2.png",
+              "alt": "NewBee Mall 管理后台页面预览",
+              "caption": "项目说明文档中的后台系统预览图"
+            }
+          ]
+        },
+        {
+          "id": "f06c7ae2-ba16-4420-90cb-1024785216f8",
+          "type": "results",
+          "title": "项目成果",
+          "content": "仓库中已包含电商运营管理模块和文档资料管理模块的前端页面及 API 调用实现，可作为完整的管理后台项目进行演示。当前仓库资料未提供用户规模、业务增长、性能优化前后对比或线上运行数据，因此暂不填写量化指标。"
+        },
+        {
+          "id": "685551af-d54d-4b80-9355-101cc09823e0",
+          "type": "responsibilities",
+          "title": "个人职责",
+          "content": "建议根据本人实际参与情况填写。可从 Vue 页面与组件开发、业务交互实现、API 联调、编辑器接入、界面样式调整和问题排查等方面说明；当前仓库只能证明这些模块存在，不能单独证明具体个人贡献。"
+        },
+        {
+          "id": "455991ed-8391-4e6e-93f3-04aa1715814c",
+          "type": "retrospective",
+          "title": "项目复盘",
+          "content": "项目覆盖了典型电商后台的多类业务流程，也展示了在既有管理系统中扩展内容工具的实践。后续可补充统一的表单校验与错误提示规范、关键流程自动化验证、权限与路由守卫说明，以及可复现的部署和演示环境。后端相关链路: HTTP 请求进入 Spring MVC Controller，参数绑定和校验后交给 Service 处理业务逻辑，再通过 MyBatis Mapper/XML 操作 MySQL，最后返回统一的 Result 响应。管理员和商城用户的 Token 通过自定义注解及 MVC 参数解析器处理。"
+        }
+      ],
+      "status": "published",
+      "createdAt": "2026-12-09T10:06:18.577Z",
+      "updatedAt": "2026-12-10T03:44:37.044Z"
+    },
     {
       "id": "4eb186f5-86b8-4065-87f3-dbceaaa272a6",
       "title": "Nest-Admin-Soybean PixelArt 创作者平台",
@@ -11,7 +138,7 @@
       "startDate": "2025-11",
       "endDate": "",
       "role": "前端开发 / 全栈协作",
-      "demoUrl": "https://www.linlingqin.top/",
+      "demoUrl": "",
       "sourceUrl": "",
       "tags": [
         "Vue 3",
@@ -158,7 +285,7 @@
       ],
       "status": "published",
       "createdAt": "2026-12-10T01:11:54.114Z",
-      "updatedAt": "2026-12-10T03:37:26.338Z"
+      "updatedAt": "2026-12-11T05:07:05.882Z"
     },
     {
       "id": "628e7cd4-97b1-4c20-9194-863dadbbb5a9",
@@ -296,133 +423,6 @@
       "updatedAt": "2026-12-10T03:37:03.736Z"
     },
     {
-      "id": "36176e36-6957-4bff-bbb4-152bf61471d7",
-      "title": "模版电商管理后台与内容工作台",
-      "summary": "面向电商运营人员的管理后台，覆盖商品、分类、订单、会员及首页内容配置等日常运营流程。当前版本还扩展了文档编辑、素材管理和标签配置能力，为内容沉淀与编辑提供统一工作台。",
-      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/java1.png",
-      "projectType": "web",
-      "startDate": "",
-      "endDate": "",
-      "role": "全栈开发",
-      "demoUrl": "",
-      "sourceUrl": "https://gitee.com/nyhxiaoning/vue3-admin.git",
-      "tags": [
-        "Java8",
-        "Spring Boot 2.7",
-        "MyBatis",
-        "MySQL",
-        "Redis",
-        "Docker-Compose",
-        "Vue 3",
-        "JavaScript",
-        "Vue Router",
-        "Vite",
-        "Element Plus",
-        "Axios",
-        "Vditor",
-        "电商管理后台",
-        "内容管理"
-      ],
-      "highlights": [
-        "实现商品、商品分类、轮播图和首页商品配置等电商运营管理功能",
-        "覆盖订单查询、详情查看、配货、出库和关闭等订单处理流程",
-        "提供会员管理、管理员账户资料与密码维护能力",
-        "扩展文档工作台，支持文稿编辑、自动保存、复制、回收站与恢复",
-        "支持短句、金句、典故等素材管理，以及标签和编辑器配置",
-        "采用 Vue Router 懒加载组织页面，并通过 Axios 统一访问后端 API",
-        "当前版本包含登录页和管理后台界面的视觉调整"
-      ],
-      "sections": [
-        {
-          "id": "87a42bff-6a92-4e9e-b9e0-dc6f6d1117b5",
-          "type": "background",
-          "title": "项目背景",
-          "content": "项目基于模版电商系统的管理后台，服务于需要维护商城商品、订单、会员及首页展示内容的运营管理人员。核心目标是将常见商城运营操作集中到统一的 Web 后台；当前代码还增加了文档与资料管理能力，扩展为兼顾电商运营和内容整理的管理工具。"
-        },
-        {
-          "id": "7cba7cea-0761-4b67-8f90-43e426d5c4cc",
-          "type": "features",
-          "title": "项目功能",
-          "content": "围绕电商日常运营和内容管理组织功能，页面通过路由拆分，业务数据经统一请求层与后端交互。",
-          "items": [
-            "管理员登录与验证码交互",
-            "首页经营数据展示",
-            "轮播图管理",
-            "首页热门、新品及推荐商品配置",
-            "商品分类查询、编辑、删除与分页",
-            "商品新增、编辑、查询及上下架管理",
-            "订单列表、订单详情、配货、出库与关闭",
-            "会员查询、状态管理",
-            "管理员资料与密码维护",
-            "文档工作台、文稿编辑、自动保存、复制、回收站与恢复",
-            "文档素材管理、标签管理与编辑器设置"
-          ]
-        },
-        {
-          "id": "201fc207-44b5-4b4f-b0b7-0f5359ea1d08",
-          "type": "tech-stack",
-          "title": "技术栈",
-          "content": "前端使用 Vue 3 构建单页管理应用，采用 Vite 开发与构建，通过 Vue Router 管理页面路由，并使用 Axios 对接管理端 API。\n后端使用 Java 8 + Spring Boot 2.7 + Spring MVC + MyBatis + MySQL + Redis，配套 Maven、HikariCP、Swagger、Lombok 和 Docker Compose。",
-          "items": [
-            "Java8",
-            "Spring Boot 2.7",
-            "MyBatis",
-            "Redis",
-            "Vue 3",
-            "JavaScript",
-            "Vite 2",
-            "Vue Router 4",
-            "Element Plus",
-            "Axios",
-            "Vditor",
-            "ECharts",
-            "WangEditor"
-          ]
-        },
-        {
-          "id": "ded10b53-6d64-4a10-b43a-389ee5e38716",
-          "type": "core-tech",
-          "title": "核心技术",
-          "content": "页面按业务模块拆分，并通过 Vue Router 懒加载路由组件；商品、分类、订单等模块以独立页面承载查询、分页和业务操作。Axios 请求层统一设置 API 前缀、凭证与 token 请求头，并配置响应拦截处理。编辑器模块使用 Vditor 提供 Markdown 编辑和预览能力，通过定时保存降低编辑内容丢失风险，同时接入素材插入、图片上传和本地化资源。开发环境使用 Vite 代理将 /api 请求转发至管理端服务，并为 Vditor 静态资源提供本地访问支持。"
-        },
-        {
-          "id": "4a8dc35f-f3d0-4b7e-b83d-1154f8403c00",
-          "type": "gallery",
-          "title": "项目图示",
-          "content": "以下为项目 README 中展示的后台系统页面预览。面试展示时建议替换为当前版本的登录页、商品管理页、订单处理页和文档编辑页截图。\n",
-          "images": [
-            {
-              "id": "da4be5fd-3b9e-4f3f-bf05-eb1e0b10e236",
-              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/java2.png",
-              "alt": "NewBee Mall 管理后台页面预览",
-              "caption": "项目说明文档中的后台系统预览图"
-            }
-          ]
-        },
-        {
-          "id": "f06c7ae2-ba16-4420-90cb-1024785216f8",
-          "type": "results",
-          "title": "项目成果",
-          "content": "仓库中已包含电商运营管理模块和文档资料管理模块的前端页面及 API 调用实现，可作为完整的管理后台项目进行演示。当前仓库资料未提供用户规模、业务增长、性能优化前后对比或线上运行数据，因此暂不填写量化指标。"
-        },
-        {
-          "id": "685551af-d54d-4b80-9355-101cc09823e0",
-          "type": "responsibilities",
-          "title": "个人职责",
-          "content": "建议根据本人实际参与情况填写。可从 Vue 页面与组件开发、业务交互实现、API 联调、编辑器接入、界面样式调整和问题排查等方面说明；当前仓库只能证明这些模块存在，不能单独证明具体个人贡献。"
-        },
-        {
-          "id": "455991ed-8391-4e6e-93f3-04aa1715814c",
-          "type": "retrospective",
-          "title": "项目复盘",
-          "content": "项目覆盖了典型电商后台的多类业务流程，也展示了在既有管理系统中扩展内容工具的实践。后续可补充统一的表单校验与错误提示规范、关键流程自动化验证、权限与路由守卫说明，以及可复现的部署和演示环境。后端相关链路: HTTP 请求进入 Spring MVC Controller，参数绑定和校验后交给 Service 处理业务逻辑，再通过 MyBatis Mapper/XML 操作 MySQL，最后返回统一的 Result 响应。管理员和商城用户的 Token 通过自定义注解及 MVC 参数解析器处理。"
-        }
-      ],
-      "status": "published",
-      "createdAt": "2026-12-09T10:06:18.577Z",
-      "updatedAt": "2026-12-10T03:44:37.044Z"
-    },
-    {
       "id": "cee17129-8673-432a-8964-106775807020",
       "title": "家庭厨房与菜谱管理小程序",
       "summary": "面向家庭烹饪场景，帮助用户整理个人菜谱与菜品、记录餐厅探店体验，并通过待做清单生成今日菜单。项目支持微信小程序和 Web 双端使用，提供本地数据持久化及 Web 端云端同步能力。",
@@ -432,7 +432,7 @@
       "endDate": "",
       "role": "待补充：根据实际参与范围填写",
       "demoUrl": "",
-      "sourceUrl": "https://github.com/nyhxiaoning/weapp-vite-tailwindcss-vue-mini",
+      "sourceUrl": "",
       "tags": [
         "微信小程序",
         "Vue 3",
@@ -554,19 +554,19 @@
       ],
       "status": "published",
       "createdAt": "2026-12-10T01:17:05.666Z",
-      "updatedAt": "2026-12-10T03:10:05.590Z"
+      "updatedAt": "2026-12-11T05:08:28.696Z"
     },
     {
       "id": "39c7f666-b73d-4508-8994-1ba01d7c5c10",
       "title": "MicPyIDEPc｜浏览器 MicroPython 与 ESP32 教学 IDE",
       "summary": "面向编程学习者和电子教学场景，提供在浏览器中编辑并运行真实 MicroPython 的实验环境。通过 Web Worker、MicroPython WASM、虚拟设备和 ESP32 电路画布，把代码执行、运行输出与外设反馈连成一条可交互的学习链路。",
-      "coverImage": "",
+      "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/ide2.png",
       "projectType": "web",
       "startDate": "2026-09",
       "endDate": "",
       "role": "前端架构师",
       "demoUrl": "",
-      "sourceUrl": "https://github.com/nyhxiaoning/react-wasm-pc",
+      "sourceUrl": "",
       "tags": [
         "React",
         "TypeScript",
@@ -637,7 +637,32 @@
           "type": "gallery",
           "title": "项目图示",
           "content": "仓库信息未提供可确认的线上截图或封面图片，暂不填入示例图片地址。可在面试材料中补充 IDE 主界面、ESP32 电路画布和运行结果截图。",
-          "images": []
+          "images": [
+            {
+              "id": "33320030-4a3c-4153-a319-dcd7bc98b6ee",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/ide2.png",
+              "alt": "在线esp32模拟",
+              "caption": "在线esp32模拟"
+            },
+            {
+              "id": "3b2d2473-1a1a-4e41-b7c1-9710731369c6",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/ide1.png",
+              "alt": "python代码实时运行",
+              "caption": "python代码实时运行"
+            },
+            {
+              "id": "079c90c0-b658-4b16-b283-5824d16c0539",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/ide3.png",
+              "alt": "物联网案例场景展示",
+              "caption": "物联网案例场景展示"
+            },
+            {
+              "id": "12ffdfdc-3a31-4e3f-88bb-424eeb57a992",
+              "url": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/ide4.png",
+              "alt": "实时设备调试输出",
+              "caption": "实时设备调试输出"
+            }
+          ]
         },
         {
           "id": "a303720a-1e25-4ad0-b7fe-6629461db82b",
@@ -658,9 +683,9 @@
           "content": "项目中最有价值的工程实践，是把 UI、代码执行、跨线程协议、硬件设备模型和电路渲染分开，使新增设备可以沿着明确边界扩展；固定并自托管 MicroPython WASM 运行时，也让依赖来源和升级过程更可追踪。高频设备事件通过最终状态合并减少了通信压力，但当前展示的是状态和采样摘要，不提供完整的波形或实时采样时序。现阶段电路模拟面向教学场景，不等同于完整电气仿真；运行期间修改的按钮和传感器输入主要在下一次 Run 生效。后续重点是补充真实浏览器 E2E、完善项目入口文档、明确 MicroPython 与 Manim 等并行方向的产品边界，并按产品目标决定是否推进 Web Serial 真机连接和发布流程。"
         }
       ],
-      "status": "draft",
+      "status": "published",
       "createdAt": "2026-12-09T11:03:50.968Z",
-      "updatedAt": "2026-12-09T12:25:27.150Z"
+      "updatedAt": "2026-12-11T05:13:40.445Z"
     },
     {
       "id": "8b613e4d-a96c-4805-970e-0213f8d0b035",
@@ -803,7 +828,7 @@
     },
     {
       "id": "c1790605-c558-47bf-81cb-37b4a502d709",
-      "title": "Cairn",
+      "title": "Book Agent",
       "summary": "Cairn 是一款本地优先的 AI 阅读桌面应用，帮助读者把自己拥有的电子书转化为按阅读预算组织、带章节来源的学习路径。读者可以逐站阅读幻灯片和旁白，也可以通过伴读 Agent 按需查阅书籍内容，并查看回答所依据的来源。\n参考了一些市面上的阅读陪伴工具",
       "coverImage": "https://pub-89dc31787b474f79812de0453f3ed50d.r2.dev/interview/cairn1.png",
       "projectType": "desktop",
@@ -811,7 +836,7 @@
       "endDate": "2026-11",
       "role": "项目开发者，负责产品设计与全栈实现",
       "demoUrl": "",
-      "sourceUrl": "https://github.com/nyhxiaoning/books-Cairn",
+      "sourceUrl": "",
       "tags": [
         "AI 阅读",
         "桌面应用",
@@ -937,7 +962,7 @@
       ],
       "status": "published",
       "createdAt": "2026-12-09T07:51:57.248Z",
-      "updatedAt": "2026-12-09T08:30:12.832Z"
+      "updatedAt": "2026-12-11T05:10:30.663Z"
     }
   ]
 }
